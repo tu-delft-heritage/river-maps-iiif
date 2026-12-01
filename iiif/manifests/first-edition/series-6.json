@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://tu-delft-heritage.github.io/river-maps-iiif/manifests/first-edition/series-6.json",
   "type": "Manifest",
   "label": {
@@ -163,7 +166,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p2-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p2-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "1. Gouda (1860)"
+                ]
+              },
+              "sheet": "1",
+              "title": "Gouda",
+              "year": "1860",
+              "bonne_north": 59500,
+              "bonne_south": 54500,
+              "bonne_east": -10000,
+              "bonne_west": -18000,
+              "bonne_corners": {
+                "top_left": [
+                  -18000,
+                  59500
+                ],
+                "top_right": [
+                  -10000,
+                  59500
+                ],
+                "bottom_right": [
+                  -10000,
+                  54500
+                ],
+                "bottom_left": [
+                  -18000,
+                  54500
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.6212232932,
+                    52.0340826304
+                  ],
+                  [
+                    4.6214844646,
+                    51.9891442491
+                  ],
+                  [
+                    4.7379467577,
+                    51.9893429632
+                  ],
+                  [
+                    4.7378023114,
+                    52.0342815406
+                  ],
+                  [
+                    4.6212232932,
+                    52.0340826304
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p3",
@@ -202,7 +274,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p3-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "2. Nieuwerkerk (1860)"
+                ]
+              },
+              "sheet": "2",
+              "title": "Nieuwerkerk",
+              "year": "1860",
+              "bonne_north": 54500,
+              "bonne_south": 49500,
+              "bonne_east": -12000,
+              "bonne_west": -20000,
+              "bonne_corners": {
+                "top_left": [
+                  -20000,
+                  54500
+                ],
+                "top_right": [
+                  -12000,
+                  54500
+                ],
+                "bottom_right": [
+                  -12000,
+                  49500
+                ],
+                "bottom_left": [
+                  -20000,
+                  49500
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.5923690762,
+                    51.9890766995
+                  ],
+                  [
+                    4.592658669,
+                    51.9441380398
+                  ],
+                  [
+                    4.7090042658,
+                    51.9443651238
+                  ],
+                  [
+                    4.7088310921,
+                    51.9893040074
+                  ],
+                  [
+                    4.5923690762,
+                    51.9890766995
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p4",
@@ -241,7 +382,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p4-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "3. Ouderkerk (1860)"
+                ]
+              },
+              "sheet": "3",
+              "title": "Ouderkerk",
+              "year": "1860",
+              "bonne_north": 49500,
+              "bonne_south": 44500,
+              "bonne_east": -15500,
+              "bonne_west": -23500,
+              "bonne_corners": {
+                "top_left": [
+                  -23500,
+                  49500
+                ],
+                "top_right": [
+                  -15500,
+                  49500
+                ],
+                "bottom_right": [
+                  -15500,
+                  44500
+                ],
+                "bottom_left": [
+                  -23500,
+                  44500
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.5417578992,
+                    51.9440027606
+                  ],
+                  [
+                    4.5420975344,
+                    51.8990638889
+                  ],
+                  [
+                    4.6583264457,
+                    51.8993406897
+                  ],
+                  [
+                    4.6581029237,
+                    51.9442798342
+                  ],
+                  [
+                    4.5417578992,
+                    51.9440027606
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p5",
