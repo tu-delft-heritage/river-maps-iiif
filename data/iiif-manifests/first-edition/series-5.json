@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462108",
   "type": "Manifest",
   "label": {
@@ -190,7 +193,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p3-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "1. Lage Zwaluwe (1858)"
+                ]
+              },
+              "sheet": "1",
+              "title": "Lage Zwaluwe",
+              "year": "1858",
+              "bonne_north": 26000.0,
+              "bonne_south": 20000.0,
+              "bonne_east": -12000.0,
+              "bonne_west": -20000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -20000.0,
+                  26000.0
+                ],
+                "top_right": [
+                  -12000.0,
+                  26000.0
+                ],
+                "bottom_right": [
+                  -12000.0,
+                  20000.0
+                ],
+                "bottom_left": [
+                  -20000.0,
+                  20000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.5940096653,
+                    51.7329217131
+                  ],
+                  [
+                    4.594351955,
+                    51.6789929166
+                  ],
+                  [
+                    4.7100168275,
+                    51.6792186884
+                  ],
+                  [
+                    4.7098121439,
+                    51.7331477506
+                  ],
+                  [
+                    4.5940096653,
+                    51.7329217131
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p4",
@@ -229,7 +301,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p4-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "2. Hooge Zwaluwe (1858)"
+                ]
+              },
+              "sheet": "2",
+              "title": "Hooge Zwaluwe",
+              "year": "1858",
+              "bonne_north": 26000.0,
+              "bonne_south": 20000.0,
+              "bonne_east": -4000.0,
+              "bonne_west": -12000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -12000.0,
+                  26000.0
+                ],
+                "top_right": [
+                  -4000.0,
+                  26000.0
+                ],
+                "bottom_right": [
+                  -4000.0,
+                  20000.0
+                ],
+                "bottom_left": [
+                  -12000.0,
+                  20000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.7098121439,
+                    51.7331477506
+                  ],
+                  [
+                    4.7100168275,
+                    51.6792186884
+                  ],
+                  [
+                    4.8256825618,
+                    51.6793308576
+                  ],
+                  [
+                    4.8256154884,
+                    51.7332600517
+                  ],
+                  [
+                    4.7098121439,
+                    51.7331477506
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p5",
@@ -268,7 +409,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p5-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p5-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "3. Geertruidenberg (1858)"
+                ]
+              },
+              "sheet": "3",
+              "title": "Geertruidenberg",
+              "year": "1858",
+              "bonne_north": 26000.0,
+              "bonne_south": 20000.0,
+              "bonne_east": 4000.0,
+              "bonne_west": -4000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -4000.0,
+                  26000.0
+                ],
+                "top_right": [
+                  4000.0,
+                  26000.0
+                ],
+                "bottom_right": [
+                  4000.0,
+                  20000.0
+                ],
+                "bottom_left": [
+                  -4000.0,
+                  20000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.8256154884,
+                    51.7332600517
+                  ],
+                  [
+                    4.8256825618,
+                    51.6793308576
+                  ],
+                  [
+                    4.9413485784,
+                    51.6793294234
+                  ],
+                  [
+                    4.9414191166,
+                    51.7332586157
+                  ],
+                  [
+                    4.8256154884,
+                    51.7332600517
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p6",
@@ -307,7 +517,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p6-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p6-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "4. 's-Gravendeel (1858)"
+                ]
+              },
+              "sheet": "4",
+              "title": "'s-Gravendeel",
+              "year": "1858",
+              "bonne_north": 32000.0,
+              "bonne_south": 26000.0,
+              "bonne_east": -12000.0,
+              "bonne_west": -20000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -20000.0,
+                  32000.0
+                ],
+                "top_right": [
+                  -12000.0,
+                  32000.0
+                ],
+                "bottom_right": [
+                  -12000.0,
+                  26000.0
+                ],
+                "bottom_left": [
+                  -20000.0,
+                  26000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.5936663037,
+                    51.7868500116
+                  ],
+                  [
+                    4.5940096653,
+                    51.7329217131
+                  ],
+                  [
+                    4.7098121439,
+                    51.7331477506
+                  ],
+                  [
+                    4.7096068189,
+                    51.7870763153
+                  ],
+                  [
+                    4.5936663037,
+                    51.7868500116
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p7",
@@ -346,7 +625,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p7-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p7-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "5. Lagenhof (1857)"
+                ]
+              },
+              "sheet": "5",
+              "title": "Lagenhof",
+              "year": "1857",
+              "bonne_north": 32000.0,
+              "bonne_south": 26000.0,
+              "bonne_east": -4000.0,
+              "bonne_west": -12000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -12000.0,
+                  32000.0
+                ],
+                "top_right": [
+                  -4000.0,
+                  32000.0
+                ],
+                "bottom_right": [
+                  -4000.0,
+                  26000.0
+                ],
+                "bottom_left": [
+                  -12000.0,
+                  26000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.7096068189,
+                    51.7870763153
+                  ],
+                  [
+                    4.7098121439,
+                    51.7331477506
+                  ],
+                  [
+                    4.8256154884,
+                    51.7332600517
+                  ],
+                  [
+                    4.8255482041,
+                    51.7871887487
+                  ],
+                  [
+                    4.7096068189,
+                    51.7870763153
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p8",
@@ -385,7 +733,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p8-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p8-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "6. Nieuwe dijk (1857)"
+                ]
+              },
+              "sheet": "6",
+              "title": "Nieuwe dijk",
+              "year": "1857",
+              "bonne_north": 32000.0,
+              "bonne_south": 26000.0,
+              "bonne_east": 4000.0,
+              "bonne_west": -4000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -4000.0,
+                  32000.0
+                ],
+                "top_right": [
+                  4000.0,
+                  32000.0
+                ],
+                "bottom_right": [
+                  4000.0,
+                  26000.0
+                ],
+                "bottom_left": [
+                  -4000.0,
+                  26000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.8255482041,
+                    51.7871887487
+                  ],
+                  [
+                    4.8256154884,
+                    51.7332600517
+                  ],
+                  [
+                    4.9414191166,
+                    51.7332586157
+                  ],
+                  [
+                    4.9414898742,
+                    51.7871873109
+                  ],
+                  [
+                    4.8255482041,
+                    51.7871887487
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p9",
@@ -424,7 +841,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p9-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p9-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "7. Dordrecht"
+                ]
+              },
+              "sheet": "7",
+              "title": "Dordrecht",
+              "year": "",
+              "bonne_north": 38000.0,
+              "bonne_south": 32000.0,
+              "bonne_east": -12000.0,
+              "bonne_west": -20000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -20000.0,
+                  38000.0
+                ],
+                "top_right": [
+                  -12000.0,
+                  38000.0
+                ],
+                "bottom_right": [
+                  -12000.0,
+                  32000.0
+                ],
+                "bottom_left": [
+                  -20000.0,
+                  32000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.593321866,
+                    51.8407778123
+                  ],
+                  [
+                    4.5936663037,
+                    51.7868500116
+                  ],
+                  [
+                    4.7096068189,
+                    51.7870763153
+                  ],
+                  [
+                    4.7094008499,
+                    51.8410043829
+                  ],
+                  [
+                    4.593321866,
+                    51.8407778123
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p10",
@@ -463,7 +949,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p10-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p10-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "8. Sliedrecht (1858)"
+                ]
+              },
+              "sheet": "8",
+              "title": "Sliedrecht",
+              "year": "1858",
+              "bonne_north": 38000.0,
+              "bonne_south": 32000.0,
+              "bonne_east": -4000.0,
+              "bonne_west": -12000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -12000.0,
+                  38000.0
+                ],
+                "top_right": [
+                  -4000.0,
+                  38000.0
+                ],
+                "bottom_right": [
+                  -4000.0,
+                  32000.0
+                ],
+                "bottom_left": [
+                  -12000.0,
+                  32000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.7094008499,
+                    51.8410043829
+                  ],
+                  [
+                    4.7096068189,
+                    51.7870763153
+                  ],
+                  [
+                    4.8255482041,
+                    51.7871887487
+                  ],
+                  [
+                    4.8254807079,
+                    51.8411169489
+                  ],
+                  [
+                    4.7094008499,
+                    51.8410043829
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p11",
@@ -502,7 +1057,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p11-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p11-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "9. Giessendam (1857)"
+                ]
+              },
+              "sheet": "9",
+              "title": "Giessendam",
+              "year": "1857",
+              "bonne_north": 38000.0,
+              "bonne_south": 32000.0,
+              "bonne_east": 4000.0,
+              "bonne_west": -4000.0,
+              "bonne_corners": {
+                "top_left": [
+                  -4000.0,
+                  38000.0
+                ],
+                "top_right": [
+                  4000.0,
+                  38000.0
+                ],
+                "bottom_right": [
+                  4000.0,
+                  32000.0
+                ],
+                "bottom_left": [
+                  -4000.0,
+                  32000.0
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.8254807079,
+                    51.8411169489
+                  ],
+                  [
+                    4.8255482041,
+                    51.7871887487
+                  ],
+                  [
+                    4.9414898742,
+                    51.7871873109
+                  ],
+                  [
+                    4.9415608522,
+                    51.8411155093
+                  ],
+                  [
+                    4.8254807079,
+                    51.8411169489
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p12",
