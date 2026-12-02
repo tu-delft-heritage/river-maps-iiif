@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://tu-delft-heritage.github.io/river-maps-iiif/manifests/first-edition/series-2.json",
   "type": "Manifest",
   "label": {
@@ -202,7 +205,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p3-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "1. Schenkenschans (1830)"
+                ]
+              },
+              "sheet": "1",
+              "title": "Schenkenschans",
+              "year": "1830",
+              "bonne_north": 42700,
+              "bonne_south": 37700,
+              "bonne_east": 88700,
+              "bonne_west": 80000,
+              "bonne_corners": {
+                "top_left": [
+                  80000,
+                  42700
+                ],
+                "top_right": [
+                  88700,
+                  42700
+                ],
+                "bottom_right": [
+                  88700,
+                  37700
+                ],
+                "bottom_left": [
+                  80000,
+                  37700
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    6.0453129078,
+                    51.8776542949
+                  ],
+                  [
+                    6.044154753,
+                    51.8327200962
+                  ],
+                  [
+                    6.1703487722,
+                    51.8314115638
+                  ],
+                  [
+                    6.1716326206,
+                    51.8763444751
+                  ],
+                  [
+                    6.0453129078,
+                    51.8776542949
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p4",
@@ -241,7 +313,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p4-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "2. Kekerdom (1830)"
+                ]
+              },
+              "sheet": "2",
+              "title": "Kekerdom",
+              "year": "1830",
+              "bonne_north": 43900,
+              "bonne_south": 38900,
+              "bonne_east": 80000,
+              "bonne_west": 72000,
+              "bonne_corners": {
+                "top_left": [
+                  72000,
+                  43900
+                ],
+                "top_right": [
+                  80000,
+                  43900
+                ],
+                "bottom_right": [
+                  80000,
+                  38900
+                ],
+                "bottom_left": [
+                  72000,
+                  38900
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.9294012884,
+                    51.8895240795
+                  ],
+                  [
+                    5.9283580854,
+                    51.8445888989
+                  ],
+                  [
+                    6.0444324348,
+                    51.8435043363
+                  ],
+                  [
+                    6.0455913147,
+                    51.8884384496
+                  ],
+                  [
+                    5.9294012884,
+                    51.8895240795
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p5",
@@ -280,7 +421,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p5-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p5-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "3. Angeren (1834)"
+                ]
+              },
+              "sheet": "3",
+              "title": "Angeren",
+              "year": "1834",
+              "bonne_north": 48900,
+              "bonne_south": 43900,
+              "bonne_east": 80000,
+              "bonne_west": 72000,
+              "bonne_corners": {
+                "top_left": [
+                  72000,
+                  48900
+                ],
+                "top_right": [
+                  80000,
+                  48900
+                ],
+                "bottom_right": [
+                  80000,
+                  43900
+                ],
+                "bottom_left": [
+                  72000,
+                  43900
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.9304472166,
+                    51.9344589064
+                  ],
+                  [
+                    5.9294012884,
+                    51.8895240795
+                  ],
+                  [
+                    6.0455913147,
+                    51.8884384496
+                  ],
+                  [
+                    6.0467532218,
+                    51.933372207
+                  ],
+                  [
+                    5.9304472166,
+                    51.9344589064
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p6",
@@ -319,7 +529,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p6-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p6-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "4. Westervoort (1833)"
+                ]
+              },
+              "sheet": "4",
+              "title": "Westervoort",
+              "year": "1833",
+              "bonne_north": 53900,
+              "bonne_south": 48900,
+              "bonne_east": 79700,
+              "bonne_west": 71700,
+              "bonne_corners": {
+                "top_left": [
+                  71700,
+                  53900
+                ],
+                "top_right": [
+                  79700,
+                  53900
+                ],
+                "bottom_right": [
+                  79700,
+                  48900
+                ],
+                "bottom_left": [
+                  71700,
+                  48900
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.9271299358,
+                    51.979431947
+                  ],
+                  [
+                    5.9260856339,
+                    51.9344974358
+                  ],
+                  [
+                    6.04239185,
+                    51.9334150194
+                  ],
+                  [
+                    6.0435524348,
+                    51.9783484632
+                  ],
+                  [
+                    5.9271299358,
+                    51.979431947
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p7",
@@ -358,7 +637,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p7-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p7-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "5. Arnhem (1838)"
+                ]
+              },
+              "sheet": "5",
+              "title": "Arnhem",
+              "year": "1838",
+              "bonne_north": 55000,
+              "bonne_south": 50000,
+              "bonne_east": 71700,
+              "bonne_west": 64000,
+              "bonne_corners": {
+                "top_left": [
+                  64000,
+                  55000
+                ],
+                "top_right": [
+                  71700,
+                  55000
+                ],
+                "bottom_right": [
+                  71700,
+                  50000
+                ],
+                "bottom_left": [
+                  64000,
+                  50000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.8152736781,
+                    51.9902525703
+                  ],
+                  [
+                    5.8143407822,
+                    51.9453172154
+                  ],
+                  [
+                    5.9263151463,
+                    51.9443830586
+                  ],
+                  [
+                    5.9273600486,
+                    51.989317492
+                  ],
+                  [
+                    5.8152736781,
+                    51.9902525703
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p8",
@@ -397,7 +745,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p8-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p8-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "6. Heteren (1838)"
+                ]
+              },
+              "sheet": "6",
+              "title": "Heteren",
+              "year": "1838",
+              "bonne_north": 55000,
+              "bonne_south": 50000,
+              "bonne_east": 64000,
+              "bonne_west": 56000,
+              "bonne_corners": {
+                "top_left": [
+                  56000,
+                  55000
+                ],
+                "top_right": [
+                  64000,
+                  55000
+                ],
+                "bottom_right": [
+                  64000,
+                  50000
+                ],
+                "bottom_left": [
+                  56000,
+                  50000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.6988156327,
+                    51.991111864
+                  ],
+                  [
+                    5.6979991253,
+                    51.9461756623
+                  ],
+                  [
+                    5.8143407822,
+                    51.9453172154
+                  ],
+                  [
+                    5.8152736781,
+                    51.9902525703
+                  ],
+                  [
+                    5.6988156327,
+                    51.991111864
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p9",
@@ -436,7 +853,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p9-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p9-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "7. Opheusden (1838)"
+                ]
+              },
+              "sheet": "7",
+              "title": "Opheusden",
+              "year": "1838",
+              "bonne_north": 53000,
+              "bonne_south": 48000,
+              "bonne_east": 56000,
+              "bonne_west": 48000,
+              "bonne_corners": {
+                "top_left": [
+                  48000,
+                  53000
+                ],
+                "top_right": [
+                  56000,
+                  53000
+                ],
+                "bottom_right": [
+                  56000,
+                  48000
+                ],
+                "bottom_left": [
+                  48000,
+                  48000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.5820731513,
+                    51.9738820584
+                  ],
+                  [
+                    5.58137378,
+                    51.9289449832
+                  ],
+                  [
+                    5.6976731191,
+                    51.9282010837
+                  ],
+                  [
+                    5.6984887737,
+                    51.9731374253
+                  ],
+                  [
+                    5.5820731513,
+                    51.9738820584
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p10",
@@ -475,7 +961,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p10-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p10-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "8. Rheenen (1838)"
+                ]
+              },
+              "sheet": "8",
+              "title": "Rheenen",
+              "year": "1838",
+              "bonne_north": 56000,
+              "bonne_south": 50000,
+              "bonne_east": 48000,
+              "bonne_west": 40000,
+              "bonne_corners": {
+                "top_left": [
+                  40000,
+                  56000
+                ],
+                "top_right": [
+                  48000,
+                  56000
+                ],
+                "bottom_right": [
+                  48000,
+                  50000
+                ],
+                "bottom_left": [
+                  40000,
+                  50000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.4660045305,
+                    52.0014748153
+                  ],
+                  [
+                    5.465303927,
+                    51.9475497883
+                  ],
+                  [
+                    5.5816533093,
+                    51.9469198551
+                  ],
+                  [
+                    5.582493652,
+                    52.0008441363
+                  ],
+                  [
+                    5.4660045305,
+                    52.0014748153
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p11",
@@ -514,7 +1069,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p11-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p11-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "8a. Supplementair blad, behorende bij blad No. 8 Rheenen"
+                ]
+              },
+              "sheet": "8a",
+              "title": "Supplementair blad, behorende bij blad No. 8 Rheenen",
+              "year": "",
+              "bonne_north": 50000,
+              "bonne_south": 48000,
+              "bonne_east": 48000,
+              "bonne_west": 44000,
+              "bonne_corners": {
+                "top_left": [
+                  44000,
+                  50000
+                ],
+                "top_right": [
+                  48000,
+                  50000
+                ],
+                "bottom_right": [
+                  48000,
+                  48000
+                ],
+                "bottom_left": [
+                  44000,
+                  48000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.5234790269,
+                    51.9472491045
+                  ],
+                  [
+                    5.5232227381,
+                    51.9292741028
+                  ],
+                  [
+                    5.58137378,
+                    51.9289449832
+                  ],
+                  [
+                    5.5816533093,
+                    51.9469198551
+                  ],
+                  [
+                    5.5234790269,
+                    51.9472491045
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p12",
@@ -553,7 +1177,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p12-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p12-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "9. Maurik (1839)"
+                ]
+              },
+              "sheet": "9",
+              "title": "Maurik",
+              "year": "1839",
+              "bonne_north": 56000,
+              "bonne_south": 51000,
+              "bonne_east": 40000,
+              "bonne_west": 32000,
+              "bonne_corners": {
+                "top_left": [
+                  32000,
+                  56000
+                ],
+                "top_right": [
+                  40000,
+                  56000
+                ],
+                "bottom_right": [
+                  40000,
+                  51000
+                ],
+                "bottom_left": [
+                  32000,
+                  51000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.3495124216,
+                    52.0019910945
+                  ],
+                  [
+                    5.3490449242,
+                    51.9570530978
+                  ],
+                  [
+                    5.4654205418,
+                    51.9565373275
+                  ],
+                  [
+                    5.4660045305,
+                    52.0014748153
+                  ],
+                  [
+                    5.3495124216,
+                    52.0019910945
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p13",
@@ -592,7 +1285,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p13-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p13-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "10. Beusichem (1839)"
+                ]
+              },
+              "sheet": "10",
+              "title": "Beusichem",
+              "year": "1839",
+              "bonne_north": 54300,
+              "bonne_south": 49300,
+              "bonne_east": 32000,
+              "bonne_west": 24000,
+              "bonne_corners": {
+                "top_left": [
+                  24000,
+                  54300
+                ],
+                "top_right": [
+                  32000,
+                  54300
+                ],
+                "bottom_right": [
+                  32000,
+                  49300
+                ],
+                "bottom_left": [
+                  24000,
+                  49300
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.2328984793,
+                    51.9871139554
+                  ],
+                  [
+                    5.2325477942,
+                    51.9421754451
+                  ],
+                  [
+                    5.3488862531,
+                    51.9417741001
+                  ],
+                  [
+                    5.3493533354,
+                    51.9867122145
+                  ],
+                  [
+                    5.2328984793,
+                    51.9871139554
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p14",
@@ -631,7 +1393,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p14-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p14-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "11. Everdingen (1839-1842)"
+                ]
+              },
+              "sheet": "11",
+              "title": "Everdingen",
+              "year": "1839-1842",
+              "bonne_north": 56400,
+              "bonne_south": 50700,
+              "bonne_east": 24000,
+              "bonne_west": 16000,
+              "bonne_corners": {
+                "top_left": [
+                  16000,
+                  56400
+                ],
+                "top_right": [
+                  24000,
+                  56400
+                ],
+                "bottom_right": [
+                  24000,
+                  50700
+                ],
+                "bottom_left": [
+                  16000,
+                  50700
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.1165404103,
+                    52.0062755185
+                  ],
+                  [
+                    5.116273086,
+                    51.9550454314
+                  ],
+                  [
+                    5.2326458938,
+                    51.9547582628
+                  ],
+                  [
+                    5.2330460404,
+                    52.0059880267
+                  ],
+                  [
+                    5.1165404103,
+                    52.0062755185
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p15",
@@ -670,7 +1501,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p15-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p15-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "12. Vianen (1837)"
+                ]
+              },
+              "sheet": "12",
+              "title": "Vianen",
+              "year": "1837",
+              "bonne_north": 56500,
+              "bonne_south": 51500,
+              "bonne_east": 16000,
+              "bonne_west": 8000,
+              "bonne_corners": {
+                "top_left": [
+                  8000,
+                  56500
+                ],
+                "top_right": [
+                  16000,
+                  56500
+                ],
+                "bottom_right": [
+                  16000,
+                  51500
+                ],
+                "bottom_left": [
+                  8000,
+                  51500
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    5.0000359433,
+                    52.0073473653
+                  ],
+                  [
+                    4.9999179361,
+                    51.9624085528
+                  ],
+                  [
+                    5.1163105572,
+                    51.9622356461
+                  ],
+                  [
+                    5.1165451073,
+                    52.0071742879
+                  ],
+                  [
+                    5.0000359433,
+                    52.0073473653
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p16",
@@ -709,7 +1609,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p16-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p16-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "13. Ameiden (1837)"
+                ]
+              },
+              "sheet": "13",
+              "title": "Ameiden",
+              "year": "1837",
+              "bonne_north": 53700,
+              "bonne_south": 48400,
+              "bonne_east": 8000,
+              "bonne_west": 0,
+              "bonne_corners": {
+                "top_left": [
+                  0,
+                  53700
+                ],
+                "top_right": [
+                  8000,
+                  53700
+                ],
+                "bottom_right": [
+                  8000,
+                  48400
+                ],
+                "bottom_left": [
+                  0,
+                  48400
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.8835253563,
+                    51.9822402962
+                  ],
+                  [
+                    4.8835238085,
+                    51.9346048782
+                  ],
+                  [
+                    4.999844926,
+                    51.934546316
+                  ],
+                  [
+                    4.9999698214,
+                    51.9821816727
+                  ],
+                  [
+                    4.8835253563,
+                    51.9822402962
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p17",
@@ -748,7 +1717,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p17-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p17-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "14. Schoonhoven (1836)"
+                ]
+              },
+              "sheet": "14",
+              "title": "Schoonhoven",
+              "year": "1836",
+              "bonne_north": 50600,
+              "bonne_south": 45600,
+              "bonne_east": 0,
+              "bonne_west": -8000,
+              "bonne_corners": {
+                "top_left": [
+                  -8000,
+                  50600
+                ],
+                "top_right": [
+                  0,
+                  50600
+                ],
+                "bottom_right": [
+                  0,
+                  45600
+                ],
+                "bottom_left": [
+                  -8000,
+                  45600
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.7671521661,
+                    51.9543224165
+                  ],
+                  [
+                    4.7672668941,
+                    51.9093831944
+                  ],
+                  [
+                    4.8835229921,
+                    51.9094388407
+                  ],
+                  [
+                    4.8835244506,
+                    51.9543781176
+                  ],
+                  [
+                    4.7671521661,
+                    51.9543224165
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p18",
@@ -787,7 +1825,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p18-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p18-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "15. Lekkerkerk (1836)"
+                ]
+              },
+              "sheet": "15",
+              "title": "Lekkerkerk",
+              "year": "1836",
+              "bonne_north": 47000,
+              "bonne_south": 42000,
+              "bonne_east": -8000,
+              "bonne_west": -16000,
+              "bonne_corners": {
+                "top_left": [
+                  -16000,
+                  47000
+                ],
+                "top_right": [
+                  -8000,
+                  47000
+                ],
+                "bottom_right": [
+                  -8000,
+                  42000
+                ],
+                "bottom_left": [
+                  -16000,
+                  42000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.6509467852,
+                    51.9217963424
+                  ],
+                  [
+                    4.6511772629,
+                    51.8768570392
+                  ],
+                  [
+                    4.7673493124,
+                    51.877026741
+                  ],
+                  [
+                    4.7672348005,
+                    51.9219662113
+                  ],
+                  [
+                    4.6509467852,
+                    51.9217963424
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p19",
@@ -826,7 +1933,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p19-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p19-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "16. Krimpen aan de Lek (1833)"
+                ]
+              },
+              "sheet": "16",
+              "title": "Krimpen aan de Lek",
+              "year": "1833",
+              "bonne_north": 47000,
+              "bonne_south": 42000,
+              "bonne_east": -16000,
+              "bonne_west": -24000,
+              "bonne_corners": {
+                "top_left": [
+                  -24000,
+                  47000
+                ],
+                "top_right": [
+                  -16000,
+                  47000
+                ],
+                "bottom_right": [
+                  -16000,
+                  42000
+                ],
+                "bottom_left": [
+                  -24000,
+                  42000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.534659946,
+                    51.9215122674
+                  ],
+                  [
+                    4.535006385,
+                    51.8765732436
+                  ],
+                  [
+                    4.6511772629,
+                    51.8768570392
+                  ],
+                  [
+                    4.6509467852,
+                    51.9217963424
+                  ],
+                  [
+                    4.534659946,
+                    51.9215122674
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p20",
@@ -865,7 +2041,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p20-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p20-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "17. Rotterdam (1834)"
+                ]
+              },
+              "sheet": "17",
+              "title": "Rotterdam",
+              "year": "1834",
+              "bonne_north": 48000,
+              "bonne_south": 43000,
+              "bonne_east": -24000,
+              "bonne_west": -32000,
+              "bonne_corners": {
+                "top_left": [
+                  -32000,
+                  48000
+                ],
+                "top_right": [
+                  -24000,
+                  48000
+                ],
+                "bottom_right": [
+                  -24000,
+                  43000
+                ],
+                "bottom_left": [
+                  -32000,
+                  43000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.418282251,
+                    51.9301016733
+                  ],
+                  [
+                    4.4187448861,
+                    51.8851631107
+                  ],
+                  [
+                    4.5349371696,
+                    51.885561076
+                  ],
+                  [
+                    4.5345905495,
+                    51.9305000307
+                  ],
+                  [
+                    4.418282251,
+                    51.9301016733
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p21",
@@ -904,7 +2149,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p21-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p21-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "18. Vlaardingen (1834)"
+                ]
+              },
+              "sheet": "18",
+              "title": "Vlaardingen",
+              "year": "1834",
+              "bonne_north": 46700,
+              "bonne_south": 40700,
+              "bonne_east": -32000,
+              "bonne_west": -40000,
+              "bonne_corners": {
+                "top_left": [
+                  -40000,
+                  46700
+                ],
+                "top_right": [
+                  -32000,
+                  46700
+                ],
+                "bottom_right": [
+                  -32000,
+                  40700
+                ],
+                "bottom_left": [
+                  -40000,
+                  40700
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.3021269062,
+                    51.9179052308
+                  ],
+                  [
+                    4.3028206226,
+                    51.8639794108
+                  ],
+                  [
+                    4.4189572928,
+                    51.8644912555
+                  ],
+                  [
+                    4.4184026524,
+                    51.9184176804
+                  ],
+                  [
+                    4.3021269062,
+                    51.9179052308
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p22",
@@ -943,7 +2257,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p22-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p22-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "19. Maassluis (1835)"
+                ]
+              },
+              "sheet": "19",
+              "title": "Maassluis",
+              "year": "1835",
+              "bonne_north": 48200,
+              "bonne_south": 40200,
+              "bonne_east": -40000,
+              "bonne_west": -45000,
+              "bonne_corners": {
+                "top_left": [
+                  -45000,
+                  48200
+                ],
+                "top_right": [
+                  -40000,
+                  48200
+                ],
+                "bottom_right": [
+                  -40000,
+                  40200
+                ],
+                "bottom_left": [
+                  -45000,
+                  40200
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.229260485,
+                    51.9310082274
+                  ],
+                  [
+                    4.2303016001,
+                    51.8591077849
+                  ],
+                  [
+                    4.3028783343,
+                    51.8594855698
+                  ],
+                  [
+                    4.301953137,
+                    51.9313866077
+                  ],
+                  [
+                    4.229260485,
+                    51.9310082274
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p23",
@@ -982,7 +2365,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p23-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p23-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "20. Brielle (1834)"
+                ]
+              },
+              "sheet": "20",
+              "title": "Brielle",
+              "year": "1834",
+              "bonne_north": 50500,
+              "bonne_south": 42500,
+              "bonne_east": -45000,
+              "bonne_west": -50000,
+              "bonne_corners": {
+                "top_left": [
+                  -50000,
+                  50500
+                ],
+                "top_right": [
+                  -45000,
+                  50500
+                ],
+                "bottom_right": [
+                  -45000,
+                  42500
+                ],
+                "bottom_left": [
+                  -50000,
+                  42500
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.1562355907,
+                    51.95125625
+                  ],
+                  [
+                    4.1573940066,
+                    51.8793567299
+                  ],
+                  [
+                    4.2300027249,
+                    51.8797792534
+                  ],
+                  [
+                    4.228960358,
+                    51.9516794397
+                  ],
+                  [
+                    4.1562355907,
+                    51.95125625
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p24",
@@ -1021,7 +2473,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p24-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p24-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "S2. Alblasserdam (1833)"
+                ]
+              },
+              "sheet": "S2",
+              "title": "Alblasserdam",
+              "year": "1833",
+              "bonne_north": 42000,
+              "bonne_south": 37000,
+              "bonne_east": -12000,
+              "bonne_west": -20000,
+              "bonne_corners": {
+                "top_left": [
+                  -20000,
+                  42000
+                ],
+                "top_right": [
+                  -12000,
+                  42000
+                ],
+                "bottom_right": [
+                  -12000,
+                  37000
+                ],
+                "bottom_left": [
+                  -20000,
+                  37000
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    4.5930916407,
+                    51.876729403
+                  ],
+                  [
+                    4.5933793472,
+                    51.8317898801
+                  ],
+                  [
+                    4.7094352229,
+                    51.8320164062
+                  ],
+                  [
+                    4.709263178,
+                    51.8769561519
+                  ],
+                  [
+                    4.5930916407,
+                    51.876729403
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p25",
@@ -1060,7 +2581,76 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p25-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p25-sheet",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "nl": [
+                  "S1. Aardt (1834)"
+                ]
+              },
+              "sheet": "S1",
+              "title": "Aardt",
+              "year": "1834",
+              "bonne_north": 47700,
+              "bonne_south": 42700,
+              "bonne_east": 88000,
+              "bonne_west": 80000,
+              "bonne_corners": {
+                "top_left": [
+                  80000,
+                  47700
+                ],
+                "top_right": [
+                  88000,
+                  47700
+                ],
+                "bottom_right": [
+                  88000,
+                  42700
+                ],
+                "bottom_left": [
+                  80000,
+                  42700
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    6.0464740874,
+                    51.9225881377
+                  ],
+                  [
+                    6.0453129078,
+                    51.8776542949
+                  ],
+                  [
+                    6.1614692417,
+                    51.8764548531
+                  ],
+                  [
+                    6.1627463046,
+                    51.9213875147
+                  ],
+                  [
+                    6.0464740874,
+                    51.9225881377
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p26",
