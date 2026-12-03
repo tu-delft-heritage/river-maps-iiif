@@ -1,0 +1,4520 @@
+{
+  "type": "AnnotationPage",
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "items": [
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F16%2F24%2F68%2F162468086036954692419263728430680359282.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/16/24/68/162468086036954692419263728430680359282.jp2",
+          "type": "ImageService2",
+          "height": 7776,
+          "width": 9039,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p3",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "3"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"9039\" height=\"7776\"><polygon points=\"454,336 8587,344 8601,7390 435,7418\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                454.3423679382251,
+                335.5946048111958
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9923129267,
+                51.8275970379
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8587.474179592404,
+                344.113306890381
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0938522366,
+                51.8274586564
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8601.371285835961,
+                7390.207800100472
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0935997111,
+                51.7735305399
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                435.4515472294077,
+                7417.8816926130485
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9921814691,
+                51.7736687583
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213174165
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F10%2F91%2F85%2F109185778125940759822767689041531203152.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/10/91/85/109185778125940759822767689041531203152.jp2",
+          "type": "ImageService2",
+          "height": 3422,
+          "width": 4866,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p4",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "4"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"4866\" height=\"3422\"><polygon points=\"371,440 4461,453 4452,3021 367,3002\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                371.06976472084534,
+                440.2516300707618
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0937974558,
+                51.8157742733
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4460.584084332564,
+                453.13735687578435
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.1445536962,
+                51.8156723865
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4451.508439435638,
+                3020.556587571982
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.1444388724,
+                51.7958988061
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                367.41788416720846,
+                3002.306971960296
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0937048343,
+                51.7960006488
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213301086
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F40%2F88%2F25%2F40882504167078160916223869646196175041.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/40/88/25/40882504167078160916223869646196175041.jp2",
+          "type": "ImageService2",
+          "height": 6714,
+          "width": 10298,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p5",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "5"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10298\" height=\"6714\"><polygon points=\"504,403 9819,430 9833,6306 481,6291\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                503.5343626440421,
+                403.1876615594049
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0937048343,
+                51.7960006488
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9818.69089995092,
+                430.2360736114258
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2096679707,
+                51.7957358335
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9833.018793960286,
+                6306.319809357457
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2093427423,
+                51.750795789
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                480.9579997771316,
+                6290.936178807955
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0934947245,
+                51.7510603445
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213439707
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F13%2F05%2F33%2F13053359566727019119028585470751216440.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/13/05/33/13053359566727019119028585470751216440.jp2",
+          "type": "ImageService2",
+          "height": 6756,
+          "width": 10297,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p6",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "6"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10297\" height=\"6756\"><polygon points=\"515,444 9799,449 9818,6308 510,6309\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                514.7098709024236,
+                444.39673254319536
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0934947245,
+                51.7510603445
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9799.170593971887,
+                448.54969849302984
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2093427423,
+                51.750795789
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9818.170592459126,
+                6307.79792178686
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2090183585,
+                51.7058553986
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                510.14483695758764,
+                6309.115313926019
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0932851602,
+                51.7061196947
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213663322
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F63%2F37%2F08%2F63370844835561300233756583844839755680.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/63/37/08/63370844835561300233756583844839755680.jp2",
+          "type": "ImageService2",
+          "height": 6633,
+          "width": 9587,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p7",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "7"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"9587\" height=\"6633\"><polygon points=\"420,381 9157,398 9186,6279 406,6268\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                419.84297848558424,
+                380.6194582706756
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2094077203,
+                51.7597838256
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9156.869584114167,
+                397.80870891180825
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3180353127,
+                51.7594324018
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9186.283913885045,
+                6279.333805885108
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3176030669,
+                51.7144924252
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                406.209859302166,
+                6268.432344679593
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2090831678,
+                51.7148435044
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213770275
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F55%2F39%2F99%2F55399993435246546038414943659193136600.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/55/39/99/55399993435246546038414943659193136600.jp2",
+          "type": "ImageService2",
+          "height": 6813,
+          "width": 10080,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p8",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "8"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10080\" height=\"6813\"><polygon points=\"358,364 9694,363 9725,6491 342,6489\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                358.30173518495195,
+                363.7765653212447
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3182258574,
+                51.7792058817
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9693.86347158914,
+                363.3440695565011
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.4341437857,
+                51.7787205781
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9725.140013822609,
+                6491.173453464964
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.4335741686,
+                51.7319836489
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                341.6645440283659,
+                6489.173453590175
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3177758303,
+                51.7324684574
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213873779
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F15%2F46%2F59%2F154659555763545649017729671545262559020.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/15/46/59/154659555763545649017729671545262559020.jp2",
+          "type": "ImageService2",
+          "height": 6422,
+          "width": 10164,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p9",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "9"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10164\" height=\"6422\"><polygon points=\"439,476 9704,479 9714,5990 420,5972\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                439.1004173603266,
+                476.3532978827079
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2751231995,
+                51.8216017791
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9703.516940080151,
+                479.2532867917064
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3911503944,
+                51.821158759
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9713.911975036412,
+                5989.749958929122
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3906748574,
+                51.7789159082
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                420.29880063035233,
+                5972.462405474355
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2747560359,
+                51.7793585194
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796213966778
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F12%2F58%2F55%2F125855630483827567575953239509827804140.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/12/58/55/125855630483827567575953239509827804140.jp2",
+          "type": "ImageService2",
+          "height": 6693,
+          "width": 10525,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p10",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "10"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10525\" height=\"6693\"><polygon points=\"424,416 10095,417 10118,6296 412,6287\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                423.65604797300466,
+                415.8355050491609
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3913632449,
+                51.8400331251
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10095.288807449662,
+                416.7123145111504
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5117890534,
+                51.8394528121
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10117.657182339773,
+                6296.3903154124855
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5111629239,
+                51.7945143145
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                412.07299165518367,
+                6286.8195781812055
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3908568405,
+                51.7950940575
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796214205632
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F13%2F50%2F42%2F135042851842667660410140037354495764945.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/13/50/42/135042851842667660410140037354495764945.jp2",
+          "type": "ImageService2",
+          "height": 6502,
+          "width": 9637,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p11",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "11"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"9637\" height=\"6502\"><polygon points=\"349,361 9251,343 9295,6205 337,6217\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                349.27707931416006,
+                360.56012699961764
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5119144752,
+                51.8484404698
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9251.310623343903,
+                342.87942255118674
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6236539957,
+                51.8477922613
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9295.310623441796,
+                6205.003299854077
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6229164236,
+                51.8028544702
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                337.4368637168252,
+                6216.53101725305
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5112880194,
+                51.8035020419
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796214416039
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F66%2F72%2F41%2F66724116675138534981311296649224190030.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/66/72/41/66724116675138534981311296649224190030.jp2",
+          "type": "ImageService2",
+          "height": 7080,
+          "width": 9900,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p12",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "12"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"9900\" height=\"7080\"><polygon points=\"327,370 9526,368 9539,6788 320,6779\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                326.7195053411401,
+                369.7955684800415
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6233587362,
+                51.8298171868
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9525.899088414084,
+                367.7370198364411
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.739401843,
+                51.8290321593
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9539.016393889273,
+                6788.087866850864
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7384646389,
+                51.7796012639
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                320.2310069864916,
+                6778.613931054836
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6225483574,
+                51.7803854435
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796214518409
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F52%2F47%2F17%2F52471715593794278211893978449459279045.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/52/47/17/52471715593794278211893978449459279045.jp2",
+          "type": "ImageService2",
+          "height": 6533,
+          "width": 10602,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p13",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "13"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10602\" height=\"6533\"><polygon points=\"358,347 10226,352 10257,6220 346,6208\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                357.8372906460778,
+                346.8680692414624
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6515278007,
+                51.7802000712
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10226.102942108611,
+                351.6587777768056
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7746876186,
+                51.779332862
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10256.989141133648,
+                6219.692341729178
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7738020127,
+                51.734395579
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                345.8451489776252,
+                6208.037153509464
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6507643572,
+                51.7352619376
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796214617200
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F86%2F81%2F86%2F86818663755511221510745054797095010356.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/86/81/86/86818663755511221510745054797095010356.jp2",
+          "type": "ImageService2",
+          "height": 6606,
+          "width": 10051,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p14",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "14"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10051\" height=\"6606\"><polygon points=\"415,394 9645,385 9674,6250 380,6242\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                415.19157436168547,
+                393.68927515250834
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.658001994,
+                51.7352145293
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9645.0810139361,
+                385.09830627083124
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7738020127,
+                51.734395579
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9673.979661306357,
+                6249.509489173317
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7729187074,
+                51.6894579443
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                379.87377104053485,
+                6242.4765082383055
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.657233366,
+                51.6902760921
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796214718961
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F16%2F72%2F72%2F167272630534994231878898145485172402749.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/16/72/72/167272630534994231878898145485172402749.jp2",
+          "type": "ImageService2",
+          "height": 7764,
+          "width": 8510,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p15",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "15"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8510\" height=\"7764\"><polygon points=\"411,345 8111,363 8113,7387 390,7401\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                410.8814948184175,
+                344.70914993814733
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7738020127,
+                51.734395579
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8111.174476428213,
+                363.3103148719133
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8707811028,
+                51.7336222031
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8112.743122224203,
+                7387.074000323705
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8696062072,
+                51.6796979084
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                390.2065591834408,
+                7400.620475621874
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7727423218,
+                51.6804703751
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215011883
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F12%2F80%2F19%2F128019280011592049360689769802422267044.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/12/80/19/128019280011592049360689769802422267044.jp2",
+          "type": "ImageService2",
+          "height": 6672,
+          "width": 10753,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p16",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "16"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10753\" height=\"6672\"><polygon points=\"432,402 10328,406 10360,6288 403,6275\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                432.16202975586873,
+                402.3536251038801
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7746876186,
+                51.779332862
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10328.441194527044,
+                406.0610075720524
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8978423554,
+                51.778337144
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10360.208049815954,
+                6287.789397340251
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8968346068,
+                51.7334008375
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                403.0394132304611,
+                6274.798688063225
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7738020127,
+                51.734395579
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215112016
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F70%2F76%2F62%2F70766292427815110069206537136812111737.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/70/76/62/70766292427815110069206537136812111737.jp2",
+          "type": "ImageService2",
+          "height": 5751,
+          "width": 4613,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p17",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "17"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"4613\" height=\"5751\"><polygon points=\"551,539 4053,529 4072,5232 562,5235\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                550.884367657953,
+                539.2202123465305
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8976405958,
+                51.769349911
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4053.493124542788,
+                528.8347864755781
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9410969994,
+                51.7689678755
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4072.494283954031,
+                5231.949088624455
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9402565362,
+                51.7330191018
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                561.9884312583515,
+                5234.920217315261
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8968346068,
+                51.7334008375
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215183288
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F15%2F62%2F71%2F156271973925563732653863020512170276026.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/15/62/71/156271973925563732653863020512170276026.jp2",
+          "type": "ImageService2",
+          "height": 6481,
+          "width": 10182,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p18",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "18"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10182\" height=\"6481\"><polygon points=\"438,431 9731,430 9744,6070 421,6062\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                437.63108245449945,
+                430.69377813312906
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8707811028,
+                51.7336222031
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9730.571512587328,
+                430.04415185631365
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9865724356,
+                51.7325942916
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9744.177847645708,
+                6069.632455349372
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9855221626,
+                51.6894558634
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                421.03121942751744,
+                6062.421858052454
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8698408932,
+                51.690482808
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215280258
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F12%2F94%2F29%2F129429431536429285557492198179586987390.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/12/94/29/129429431536429285557492198179586987390.jp2",
+          "type": "ImageService2",
+          "height": 6709,
+          "width": 10191,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p19",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "19"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10191\" height=\"6709\"><polygon points=\"423,442 9705,427 9742,6297 451,6303\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                423.2934264237654,
+                442.1260725513676
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9103299304,
+                51.6901363002
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9705.230556753106,
+                427.3159286992175
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0260093297,
+                51.6890695936
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9742.23311585924,
+                6297.311827617331
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0248780582,
+                51.6441337608
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                450.61338116028276,
+                6302.9462556881745
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9093130094,
+                51.6451994233
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215424847
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F27%2F44%2F00%2F27440096928078756080034297073375071879.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/27/44/00/27440096928078756080034297073375071879.jp2",
+          "type": "ImageService2",
+          "height": 6312,
+          "width": 10688,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p20",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "20"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10688\" height=\"6312\"><polygon points=\"389,399 10276,413 10306,5944 388,5925\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                389.63429445882497,
+                398.5810494274734
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9382047755,
+                51.6449436477
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10275.67276371987,
+                411.91514224084443
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0609909917,
+                51.6437774667
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10305.50384559376,
+                5943.750196595497
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0598967701,
+                51.6015377866
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                388.04006196629996,
+                5924.073076479416
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9372244682,
+                51.6027028956
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215649627
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F15%2F43%2F30%2F15433088940441595656776161984816539623.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/15/43/30/15433088940441595656776161984816539623.jp2",
+          "type": "ImageService2",
+          "height": 6592,
+          "width": 10089,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p21",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "21"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10089\" height=\"6592\"><polygon points=\"405,368 9688,382 9704,6263 383,6250\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                404.6601431896323,
+                368.4985390500765
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9805212883,
+                51.6023062969
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9687.904065795292,
+                381.9537768769144
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0959756285,
+                51.6011707476
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9703.953669649678,
+                6262.686775845418
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0947789409,
+                51.55623493
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                382.9174138308607,
+                6249.821083943199
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9794383632,
+                51.55736937
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796215857587
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F16%2F81%2F18%2F168118413297458864790246188632346973770.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/16/81/18/168118413297458864790246188632346973770.jp2",
+          "type": "ImageService2",
+          "height": 6561,
+          "width": 10881,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p22",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "22"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10881\" height=\"6561\"><polygon points=\"230,386 10630,377 10652,6237 239,6239\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                229.51741654181154,
+                386.2114821846765
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0443181459,
+                51.5567451853
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10629.964407286601,
+                377.1680104174094
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1740721267,
+                51.5553892972
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10651.83813468525,
+                6237.393934906547
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1728005418,
+                51.510453947
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                238.85093671620837,
+                6239.38793544307
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0431741964,
+                51.511808512
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216045452
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F84%2F73%2F52%2F84735229511417318472575478491083962184.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/84/73/52/84735229511417318472575478491083962184.jp2",
+          "type": "ImageService2",
+          "height": 6583,
+          "width": 10068,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p23",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "23"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10068\" height=\"6583\"><polygon points=\"430,417 9637,417 9651,6275 423,6269\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                430.2794651915787,
+                417.12733811507564
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0863838274,
+                51.5113729032
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9637.263888353355,
+                417.3489955994492
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2016053257,
+                51.5101334841
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9651.081958537496,
+                6274.566388759926
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2003087447,
+                51.4651980869
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                423.1996314602313,
+                6269.088834682084
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0852003992,
+                51.4664362977
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216125568
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F21%2F26%2F76%2F21267622773207785802361493990338760056.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/21/26/76/21267622773207785802361493990338760056.jp2",
+          "type": "ImageService2",
+          "height": 6421,
+          "width": 10012,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p24",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "24"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10012\" height=\"6421\"><polygon points=\"423,463 9565,457 9569,6055 400,6032\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                422.7902167731405,
+                463.00059411499376
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1067836839,
+                51.466212744
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9564.863641388272,
+                456.7651680741903
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2218908516,
+                51.4649533377
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9569.406989685649,
+                6055.29873194225
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2206289738,
+                51.4218152463
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                400.1753714018358,
+                6032.08253473233
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1056301534,
+                51.4230734751
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216210363
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F64%2F67%2F26%2F64672605954570660509714588875571638615.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/64/67/26/64672605954570660509714588875571638615.jp2",
+          "type": "ImageService2",
+          "height": 6551,
+          "width": 10146,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p25",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "25"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10146\" height=\"6551\"><polygon points=\"388,394 9715,392 9741,6286 402,6281\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                388.21865234654683,
+                394.1309130986265
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1056301534,
+                51.4230734751
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9715.193640103294,
+                392.3565778296283
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2206289738,
+                51.4218152463
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9740.598702708012,
+                6285.96732950425
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.2193178451,
+                51.376879381
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                401.72393942060637,
+                6281.232860004153
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1044316008,
+                51.3781363856
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216264245
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F73%2F01%2F23%2F73012385551022416487623534889486888637.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/73/01/23/73012385551022416487623534889486888637.jp2",
+          "type": "ImageService2",
+          "height": 6738,
+          "width": 10107,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p26",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "26"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10107\" height=\"6738\"><polygon points=\"475,403 9637,409 9652,6467 458,6453\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                474.6187021832443,
+                403.12723388430953
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0828897444,
+                51.3783595129
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9637.045161659204,
+                408.9109538850308
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1977771576,
+                51.3771236635
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9652.330998965801,
+                6466.669924308033
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1964390657,
+                51.3303897339
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                457.9157560457009,
+                6452.713671407874
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0816684282,
+                51.331624334
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216442143
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F69%2F57%2F09%2F69570956496677321072282362618961166865.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/69/57/09/69570956496677321072282362618961166865.jp2",
+          "type": "ImageService2",
+          "height": 6619,
+          "width": 10068,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p27",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "27"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10068\" height=\"6619\"><polygon points=\"373,395 9672,401 9697,6289 370,6282\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                373.2490017235385,
+                394.97189795848885
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0314543936,
+                51.3321290271
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9671.970979634547,
+                401.3046191520971
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1462276708,
+                51.3309437406
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9697.35895711759,
+                6288.955937374937
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1449934202,
+                51.2860063642
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                370.2274683355204,
+                6281.50811897942
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0303321424,
+                51.2871904998
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216494283
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F10%2F31%2F08%2F103108206376192494928090471054374273005.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/10/31/08/103108206376192494928090471054374273005.jp2",
+          "type": "ImageService2",
+          "height": 6705,
+          "width": 10068,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p28",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "28"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10068\" height=\"6705\"><polygon points=\"355,439 9648,429 9684,6309 357,6316\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                355.43107590059736,
+                439.4182982651618
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9729993655,
+                51.2877403381
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9648.2801428107,
+                428.9100188824438
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0876635173,
+                51.2866125081
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9684.185698959542,
+                6309.276238512062
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0864882994,
+                51.2416741842
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                356.7742303956829,
+                6316.276237914531
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9719358696,
+                51.2428009201
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216557050
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F11%2F49%2F60%2F114960009184814957403634947354736645493.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/11/49/60/114960009184814957403634947354736645493.jp2",
+          "type": "ImageService2",
+          "height": 6293,
+          "width": 10059,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p29",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "29"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10059\" height=\"6293\"><polygon points=\"356,393 9671,405 9684,5929 351,5926\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                356.3778579504746,
+                393.2123416698751
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.92897731,
+                51.2431944404
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9670.80367344385,
+                404.8993580976954
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0435317956,
+                51.2421098942
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9683.959579436174,
+                5929.123890725997
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0424691309,
+                51.199867146
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                351.4020350501554,
+                5926.066875887139
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9280194092,
+                51.2009507041
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216661261
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F10%2F62%2F98%2F106298707012634869673952877281252925224.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/10/62/98/106298707012634869673952877281252925224.jp2",
+          "type": "ImageService2",
+          "height": 3591,
+          "width": 5334,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p30",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "30"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5334\" height=\"3591\"><polygon points=\"332,358 5002,351 5000,3240 331,3256\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                332.15550870024003,
+                357.69860803965645
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8202435032,
+                51.1784949795
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5001.85890794658,
+                350.78824585129837
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8774424295,
+                51.1780201826
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4999.6859478551605,
+                3240.0052876802697
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8769588379,
+                51.1555496774
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                330.9041542170814,
+                3255.743307675446
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8197876912,
+                51.1560242444
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216738038
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F23%2F25%2F98%2F23259810437933308019594150626407428666.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/23/25/98/23259810437933308019594150626407428666.jp2",
+          "type": "ImageService2",
+          "height": 6643,
+          "width": 10665,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p31",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "31"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10665\" height=\"6643\"><polygon points=\"368,386 10258,371 10292,6378 369,6380\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                367.8967493059637,
+                386.40427952982793
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8779460257,
+                51.201389414
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10258.181888588075,
+                370.59151145426426
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9995511159,
+                51.2002866527
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10292.425069430312,
+                6377.886769597802
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9984434387,
+                51.1544480052
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                369.019198112891,
+                6380.3432850484205
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8769588379,
+                51.1555496774
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216814678
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F39%2F42%2F15%2F39421577908730824849009610745175765101.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/39/42/15/39421577908730824849009610745175765101.jp2",
+          "type": "ImageService2",
+          "height": 6578,
+          "width": 10918,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p32",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "32"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10918\" height=\"6578\"><polygon points=\"250,406 10652,406 10667,6262 247,6254\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                249.6339449873968,
+                406.2667773310143
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8026361227,
+                51.1561611397
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10651.804692549098,
+                406.1348666098566
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9312703125,
+                51.155072834
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10667.064760328622,
+                6261.568172038187
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9302523186,
+                51.1101320186
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                246.51493665855463,
+                6254.016910989588
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8017428929,
+                51.1112192714
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216884610
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F12%2F49%2F47%2F124947717658160501694992730901607232776.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/12/49/47/124947717658160501694992730901607232776.jp2",
+          "type": "ImageService2",
+          "height": 6821,
+          "width": 10263,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p33",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "33"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10263\" height=\"6821\"><polygon points=\"341,383 9863,398 9905,6451 342,6426\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                341.23640587813117,
+                383.2933328453573
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7503375046,
+                51.1116144134
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9862.732884220373,
+                397.50311265234666
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8688541217,
+                51.110669198
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9904.603530142545,
+                6450.946228808125
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8678600099,
+                51.0639298325
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                342.390399205082,
+                6425.631119376105
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7494627515,
+                51.0648740979
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796216984889
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F80%2F69%2F84%2F80698440023140816371319289082475080143.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/80/69/84/80698440023140816371319289082475080143.jp2",
+          "type": "ImageService2",
+          "height": 6898,
+          "width": 10022,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p34",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "34"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10022\" height=\"6898\"><polygon points=\"375,408 9626,396 9654,6602 382,6602\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                375.04519962601324,
+                407.8802901519583
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7180795667,
+                51.0651041573
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9625.801646979491,
+                395.6307751395095
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8321986947,
+                51.0642269467
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9654.40294735136,
+                6602.382573144906
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8312247372,
+                51.0165880481
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                382.33017903001866,
+                6601.669412974336
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7172225554,
+                51.017464361
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217046677
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F62%2F86%2F18%2F62861871621392005053259103508733738399.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/62/86/18/62861871621392005053259103508733738399.jp2",
+          "type": "ImageService2",
+          "height": 6372,
+          "width": 10104,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p35",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "35"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10104\" height=\"6372\"><polygon points=\"387,435 9694,435 9714,5956 383,5950\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                386.6468708325094,
+                435.123468161839
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6958466835,
+                51.0176162041
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9694.476838883793,
+                435.10758800844826
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8098496587,
+                51.0167608857
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9713.630536146056,
+                5956.250044356104
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8090075692,
+                50.9745145801
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                382.79326888725427,
+                5950.03724365462
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6951080379,
+                50.9753691229
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217141748
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F15%2F38%2F19%2F153819350848463315262827775062571474250.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/15/38/19/153819350848463315262827775062571474250.jp2",
+          "type": "ImageService2",
+          "height": 6639,
+          "width": 10150,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p36",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "36"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10150\" height=\"6639\"><polygon points=\"398,409 9725,402 9761,6296 405,6298\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                397.7476247638153,
+                409.16665659053007
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6808703117,
+                50.9754680748
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9725.154558621498,
+                402.4412586996902
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7947703593,
+                50.9746275158
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9760.57473002154,
+                6296.13580039246
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7938904664,
+                50.9296841849
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                404.74461351672903,
+                6297.720485873297
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.680100194,
+                50.930523934
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217298766
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F59%2F65%2F51%2F5965512632120225040052319596346243079.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/59/65/51/5965512632120225040052319596346243079.jp2",
+          "type": "ImageService2",
+          "height": 6580,
+          "width": 10098,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p37",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "37"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10098\" height=\"6580\"><polygon points=\"353,396 9712,387 9746,6290 347,6281\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                353.3372869544864,
+                396.29721906736086
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.665876131,
+                50.9306210442
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9712.117851944895,
+                386.7954495540414
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7796669093,
+                50.9297952656
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                9745.524027712434,
+                6289.639135399439
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7788029548,
+                50.8848514736
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                347.33582700083394,
+                6281.2517248981
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6651216726,
+                50.8856764573
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217424156
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F16%2F85%2F00%2F168500244802708977454065654071474611493.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/16/85/00/168500244802708977454065654071474611493.jp2",
+          "type": "ImageService2",
+          "height": 10050,
+          "width": 6572,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p38",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "38"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"6572\" height=\"10050\"><polygon points=\"343,403 6220,365 6220,9693 349,9709\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                342.5563127583669,
+                402.80526969992655
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6651216726,
+                50.8856764573
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6219.523569142873,
+                364.65554536974224
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7361729451,
+                50.8851739272
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6219.979663331553,
+                9692.52441494764
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7348606879,
+                50.8132626276
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                349.07189667985466,
+                9709.1055699016
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6639185505,
+                50.8137643849
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217512977
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F48%2F81%2F58%2F48815894828863509827474278604170439977.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/48/81/58/48815894828863509827474278604170439977.jp2",
+          "type": "ImageService2",
+          "height": 11399,
+          "width": 6670,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462072/canvas/p39",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "39"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462072",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.101 (Dk37-3)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"6670\" height=\"11399\"><polygon points=\"394,440 6277,414 6259,10905 389,10902\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                393.8529540960195,
+                440.24962022764123
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6497299452,
+                50.8138595104
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6277.47241299959,
+                413.68959599245824
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.7206723825,
+                50.813366463
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6259.233405285658,
+                10905.120868833275
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.719226946,
+                50.7324649894
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                388.9183897688368,
+                10901.701328000829
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6484067551,
+                50.7329571854
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1796217584467
+          }
+        }
+      }
+    }
+  ]
+}
