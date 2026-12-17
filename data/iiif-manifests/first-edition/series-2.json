@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462106",
   "type": "Manifest",
   "label": {
@@ -158,7 +161,7 @@
       "type": "Canvas",
       "label": {
         "none": [
-          "3"
+          "1. Schenkenschans (1830)"
         ]
       },
       "height": 6538,
@@ -190,14 +193,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                42700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0453129078,
+                51.8776542949
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                88700.0,
+                42700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1716326206,
+                51.8763444751
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                88700.0,
+                37700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1703487722,
+                51.8314115638
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                37700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.044154753,
+                51.8327200962
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Schenkenschans"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1830"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "1"
+            ]
+          }
+        }
+      ],
+      "navDate": "1830-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p4",
       "type": "Canvas",
       "label": {
         "none": [
-          "4"
+          "2. Kekerdom (1830)"
         ]
       },
       "height": 6642,
@@ -229,14 +341,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                72000.0,
+                43900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9294012884,
+                51.8895240795
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                43900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0455913147,
+                51.8884384496
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                38900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0444324348,
+                51.8435043363
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                72000.0,
+                38900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9283580854,
+                51.8445888989
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Kekerdom"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1830"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "2"
+            ]
+          }
+        }
+      ],
+      "navDate": "1830-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p5",
       "type": "Canvas",
       "label": {
         "none": [
-          "5"
+          "3. Angeren (1834)"
         ]
       },
       "height": 6771,
@@ -268,14 +489,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p5-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                72000.0,
+                48900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9304472166,
+                51.9344589064
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                48900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0467532218,
+                51.933372207
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                43900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0455913147,
+                51.8884384496
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                72000.0,
+                43900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9294012884,
+                51.8895240795
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Angeren"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1834"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "3"
+            ]
+          }
+        }
+      ],
+      "navDate": "1834-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p6",
       "type": "Canvas",
       "label": {
         "none": [
-          "6"
+          "4. Westervoort (1835)"
         ]
       },
       "height": 6904,
@@ -307,14 +637,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p6-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                71700.0,
+                53900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9271299358,
+                51.979431947
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                79700.0,
+                53900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0435524348,
+                51.9783484632
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                79700.0,
+                48900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.04239185,
+                51.9334150194
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                71700.0,
+                48900.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9260856339,
+                51.9344974358
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Westervoort"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1835"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "4"
+            ]
+          }
+        }
+      ],
+      "navDate": "1835-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p7",
       "type": "Canvas",
       "label": {
         "none": [
-          "7"
+          "5. Arnhem (1838)"
         ]
       },
       "height": 6807,
@@ -346,14 +785,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p7-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                64000.0,
+                55000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8152736781,
+                51.9902525703
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                71700.0,
+                55000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9273600486,
+                51.989317492
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                71700.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.9263151463,
+                51.9443830586
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                64000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8143407822,
+                51.9453172154
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Arnhem"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1838"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "5"
+            ]
+          }
+        }
+      ],
+      "navDate": "1838-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p8",
       "type": "Canvas",
       "label": {
         "none": [
-          "8"
+          "6. Heteren (1838)"
         ]
       },
       "height": 6886,
@@ -385,14 +933,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p8-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                56000.0,
+                55000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6988156327,
+                51.991111864
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                64000.0,
+                55000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8152736781,
+                51.9902525703
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                64000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.8143407822,
+                51.9453172154
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                56000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6979991253,
+                51.9461756623
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Heteren"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1838"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "6"
+            ]
+          }
+        }
+      ],
+      "navDate": "1838-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p9",
       "type": "Canvas",
       "label": {
         "none": [
-          "9"
+          "7. Opheusden (1838)"
         ]
       },
       "height": 6703,
@@ -424,14 +1081,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p9-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                53000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5820731513,
+                51.9738820584
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                56000.0,
+                53000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6984887737,
+                51.9731374253
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                56000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.6976731191,
+                51.9282010837
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.58137378,
+                51.9289449832
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Opheusden"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1838"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "7"
+            ]
+          }
+        }
+      ],
+      "navDate": "1838-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p10",
       "type": "Canvas",
       "label": {
         "none": [
-          "10"
+          "8. Rheenen (1838)"
         ]
       },
       "height": 7650,
@@ -463,14 +1229,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p10-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                40000.0,
+                56000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.4660045305,
+                52.0014748153
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                56000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.582493652,
+                52.0008441363
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5816533093,
+                51.9469198551
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                40000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.465303927,
+                51.9475497883
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Rheenen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1838"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "8"
+            ]
+          }
+        }
+      ],
+      "navDate": "1838-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p11",
       "type": "Canvas",
       "label": {
         "none": [
-          "11"
+          "8a. Supplementair blad, behorende bij blad No. 8 Rheenen"
         ]
       },
       "height": 4885,
@@ -502,6 +1377,102 @@
             }
           ]
         }
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p11-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                44000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5234790269,
+                51.9472491045
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                50000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5816533093,
+                51.9469198551
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                48000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.58137378,
+                51.9289449832
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                44000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.5232227381,
+                51.9292741028
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Supplementair blad, behorende bij blad No. 8 Rheenen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "8a"
+            ]
+          }
+        }
       ]
     },
     {
@@ -509,7 +1480,7 @@
       "type": "Canvas",
       "label": {
         "none": [
-          "12"
+          "9. Maurik (1839)"
         ]
       },
       "height": 6855,
@@ -541,14 +1512,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p12-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                32000.0,
+                56000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3495124216,
+                52.0019910945
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                40000.0,
+                56000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.4660045305,
+                52.0014748153
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                40000.0,
+                51000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.4654205418,
+                51.9565373275
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                32000.0,
+                51000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3490449242,
+                51.9570530978
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Maurik"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1839"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "9"
+            ]
+          }
+        }
+      ],
+      "navDate": "1839-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p13",
       "type": "Canvas",
       "label": {
         "none": [
-          "13"
+          "10. Beusichem (1839)"
         ]
       },
       "height": 6924,
@@ -580,14 +1660,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p13-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                24000.0,
+                54300.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2328984793,
+                51.9871139554
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                32000.0,
+                54300.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3493533354,
+                51.9867122145
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                32000.0,
+                49300.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.3488862531,
+                51.9417741001
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                24000.0,
+                49300.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2325477942,
+                51.9421754451
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Beusichem"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1839"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "10"
+            ]
+          }
+        }
+      ],
+      "navDate": "1839-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p14",
       "type": "Canvas",
       "label": {
         "none": [
-          "14"
+          "11. Everdingen (1839-1842)"
         ]
       },
       "height": 7611,
@@ -619,14 +1808,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p14-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                16000.0,
+                56400.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.1165404103,
+                52.0062755185
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                24000.0,
+                56400.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2330460404,
+                52.0059880267
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                24000.0,
+                50700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.2326458938,
+                51.9547582628
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                16000.0,
+                50700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.116273086,
+                51.9550454314
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Everdingen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1839-1842"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "11"
+            ]
+          }
+        }
+      ],
+      "navDate": "1842-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p15",
       "type": "Canvas",
       "label": {
         "none": [
-          "15"
+          "12. Vianen (1837)"
         ]
       },
       "height": 6864,
@@ -658,14 +1956,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p15-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                8000.0,
+                56500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.0000359433,
+                52.0073473653
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                16000.0,
+                56500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.1165451073,
+                52.0071742879
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                16000.0,
+                51500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5.1163105572,
+                51.9622356461
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                8000.0,
+                51500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9999179361,
+                51.9624085528
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Vianen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1837"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "12"
+            ]
+          }
+        }
+      ],
+      "navDate": "1837-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p16",
       "type": "Canvas",
       "label": {
         "none": [
-          "16"
+          "13. Ameiden (1837)"
         ]
       },
       "height": 7141,
@@ -697,14 +2104,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p16-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                0.0,
+                53700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8835253563,
+                51.9822402962
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                8000.0,
+                53700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9999698214,
+                51.9821816727
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                8000.0,
+                48400.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.999844926,
+                51.934546316
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                0.0,
+                48400.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8835238085,
+                51.9346048782
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Ameiden"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1837"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "13"
+            ]
+          }
+        }
+      ],
+      "navDate": "1837-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p17",
       "type": "Canvas",
       "label": {
         "none": [
-          "17"
+          "14. Schoonhoven (1836)"
         ]
       },
       "height": 6927,
@@ -736,14 +2252,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p17-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -8000.0,
+                50600.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7671521661,
+                51.9543224165
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                0.0,
+                50600.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8835244506,
+                51.9543781176
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                0.0,
+                45600.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8835229921,
+                51.9094388407
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -8000.0,
+                45600.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7672668941,
+                51.9093831944
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Schoonhoven"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1836"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "14"
+            ]
+          }
+        }
+      ],
+      "navDate": "1836-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p18",
       "type": "Canvas",
       "label": {
         "none": [
-          "18"
+          "15. Lekkerkerk (1836)"
         ]
       },
       "height": 6822,
@@ -775,14 +2400,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p18-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -16000.0,
+                47000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6509467852,
+                51.9217963424
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -8000.0,
+                47000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7672348005,
+                51.9219662113
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -8000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7673493124,
+                51.877026741
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -16000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6511772629,
+                51.8768570392
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Lekkerkerk"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1836"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "15"
+            ]
+          }
+        }
+      ],
+      "navDate": "1836-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p19",
       "type": "Canvas",
       "label": {
         "none": [
-          "19"
+          "16. Krimpen aan de Lek (1833)"
         ]
       },
       "height": 6915,
@@ -814,14 +2548,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p19-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -24000.0,
+                47000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.534659946,
+                51.9215122674
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -16000.0,
+                47000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6509467852,
+                51.9217963424
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -16000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6511772629,
+                51.8768570392
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -24000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.535006385,
+                51.8765732436
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Krimpen aan de Lek"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1833"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "16"
+            ]
+          }
+        }
+      ],
+      "navDate": "1833-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p20",
       "type": "Canvas",
       "label": {
         "none": [
-          "20"
+          "17. Rotterdam (1834)"
         ]
       },
       "height": 6975,
@@ -853,14 +2696,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p20-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -32000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.418282251,
+                51.9301016733
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -24000.0,
+                48000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5345905495,
+                51.9305000307
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -24000.0,
+                43000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5349371696,
+                51.885561076
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -32000.0,
+                43000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.4187448861,
+                51.8851631107
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Rotterdam"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1834"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "17"
+            ]
+          }
+        }
+      ],
+      "navDate": "1834-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p21",
       "type": "Canvas",
       "label": {
         "none": [
-          "21"
+          "18. Vlaardingen (1834)"
         ]
       },
       "height": 7591,
@@ -892,14 +2844,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p21-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -40000.0,
+                46700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.3021269062,
+                51.9179052308
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -32000.0,
+                46700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.4184026524,
+                51.9184176804
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -32000.0,
+                40700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.4189572928,
+                51.8644912555
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -40000.0,
+                40700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.3028206226,
+                51.8639794108
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Vlaardingen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1834"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "18"
+            ]
+          }
+        }
+      ],
+      "navDate": "1834-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p22",
       "type": "Canvas",
       "label": {
         "none": [
-          "22"
+          "19. Maassluis (1835)"
         ]
       },
       "height": 10130,
@@ -931,14 +2992,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p22-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -45000.0,
+                48200.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.229260485,
+                51.9310082274
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -40000.0,
+                48200.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.301953137,
+                51.9313866077
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -40000.0,
+                40200.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.3028783343,
+                51.8594855698
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -45000.0,
+                40200.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.2303016001,
+                51.8591077849
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Maassluis"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1835"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "19"
+            ]
+          }
+        }
+      ],
+      "navDate": "1835-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p23",
       "type": "Canvas",
       "label": {
         "none": [
-          "23"
+          "20. Brielle (1835)"
         ]
       },
       "height": 10347,
@@ -970,14 +3140,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p23-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -50000.0,
+                50500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.1562355907,
+                51.95125625
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -45000.0,
+                50500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.228960358,
+                51.9516794397
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -45000.0,
+                42500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.2300027249,
+                51.8797792534
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -50000.0,
+                42500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.1573940066,
+                51.8793567299
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Brielle"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1835"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "20"
+            ]
+          }
+        }
+      ],
+      "navDate": "1835-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p24",
       "type": "Canvas",
       "label": {
         "none": [
-          "24"
+          "S2. Alblasserdam (1833)"
         ]
       },
       "height": 6727,
@@ -1009,14 +3288,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p24-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5930916407,
+                51.876729403
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                42000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.709263178,
+                51.8769561519
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                37000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7094352229,
+                51.8320164062
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                37000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5933793472,
+                51.8317898801
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Alblasserdam"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1833"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "S2"
+            ]
+          }
+        }
+      ],
+      "navDate": "1833-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p25",
       "type": "Canvas",
       "label": {
         "none": [
-          "25"
+          "S1. Aardt (1834)"
         ]
       },
       "height": 6843,
@@ -1048,7 +3436,116 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p25-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                47700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0464740874,
+                51.9225881377
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                88000.0,
+                47700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1627463046,
+                51.9213875147
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                88000.0,
+                42700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.1614692417,
+                51.8764548531
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                80000.0,
+                42700.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                6.0453129078,
+                51.8776542949
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Aardt"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1834"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "S1"
+            ]
+          }
+        }
+      ],
+      "navDate": "1834-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462106/canvas/p26",

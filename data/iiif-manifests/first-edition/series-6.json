@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462063",
   "type": "Manifest",
   "label": {
@@ -119,7 +122,7 @@
       "type": "Canvas",
       "label": {
         "none": [
-          "2"
+          "1. Gouda (1860)"
         ]
       },
       "height": 6806,
@@ -151,14 +154,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p2-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -18000.0,
+                59500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6212232932,
+                52.0340826304
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -10000.0,
+                59500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7378023114,
+                52.0342815406
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -10000.0,
+                54500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7379467577,
+                51.9893429632
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -18000.0,
+                54500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6214844646,
+                51.9891442491
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Gouda"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1860"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "1"
+            ]
+          }
+        }
+      ],
+      "navDate": "1860-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p3",
       "type": "Canvas",
       "label": {
         "none": [
-          "3"
+          "2. Nieuwerkerk (1860)"
         ]
       },
       "height": 6806,
@@ -190,14 +302,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                54500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5923690762,
+                51.9890766995
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                54500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7088310921,
+                51.9893040074
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                49500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7090042658,
+                51.9443651238
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                49500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.592658669,
+                51.9441380398
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Nieuwerkerk"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1860"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "2"
+            ]
+          }
+        }
+      ],
+      "navDate": "1860-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p4",
       "type": "Canvas",
       "label": {
         "none": [
-          "4"
+          "3. Ouderkerk (1860)"
         ]
       },
       "height": 6805,
@@ -229,7 +450,116 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -23500.0,
+                49500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5417578992,
+                51.9440027606
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -15500.0,
+                49500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6581029237,
+                51.9442798342
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -15500.0,
+                44500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.6583264457,
+                51.8993406897
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -23500.0,
+                44500.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5420975344,
+                51.8990638889
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Ouderkerk"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1860"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "3"
+            ]
+          }
+        }
+      ],
+      "navDate": "1860-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462063/canvas/p5",

@@ -1,5 +1,8 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
   "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462108",
   "type": "Manifest",
   "label": {
@@ -158,7 +161,7 @@
       "type": "Canvas",
       "label": {
         "none": [
-          "3"
+          "1. Lage Zwaluwe (1858)"
         ]
       },
       "height": 7806,
@@ -190,14 +193,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p3-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5940096653,
+                51.7329217131
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7098121439,
+                51.7331477506
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7100168275,
+                51.6792186884
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.594351955,
+                51.6789929166
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Lage Zwaluwe"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "1"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p4",
       "type": "Canvas",
       "label": {
         "none": [
-          "4"
+          "2. Hooge Zwaluwe (1858)"
         ]
       },
       "height": 7806,
@@ -229,14 +341,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p4-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7098121439,
+                51.7331477506
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256154884,
+                51.7332600517
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256825618,
+                51.6793308576
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7100168275,
+                51.6792186884
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Hooge Zwaluwe"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "2"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p5",
       "type": "Canvas",
       "label": {
         "none": [
-          "5"
+          "3. Geertruidenberg (1858)"
         ]
       },
       "height": 7780,
@@ -268,14 +489,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p5-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256154884,
+                51.7332600517
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9414191166,
+                51.7332586157
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9413485784,
+                51.6793294234
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                20000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256825618,
+                51.6793308576
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Geertruidenberg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "3"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p6",
       "type": "Canvas",
       "label": {
         "none": [
-          "6"
+          "4. 's-Gravendeel (1858)"
         ]
       },
       "height": 7839,
@@ -307,14 +637,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p6-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5936663037,
+                51.7868500116
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7096068189,
+                51.7870763153
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7098121439,
+                51.7331477506
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5940096653,
+                51.7329217131
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "'s-Gravendeel"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "4"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p7",
       "type": "Canvas",
       "label": {
         "none": [
-          "7"
+          "5. Lagenhof (1857)"
         ]
       },
       "height": 7849,
@@ -346,14 +785,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p7-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7096068189,
+                51.7870763153
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8255482041,
+                51.7871887487
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256154884,
+                51.7332600517
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7098121439,
+                51.7331477506
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Lagenhof"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1857"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "5"
+            ]
+          }
+        }
+      ],
+      "navDate": "1857-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p8",
       "type": "Canvas",
       "label": {
         "none": [
-          "8"
+          "6. Nieuwe dijk (1857)"
         ]
       },
       "height": 7839,
@@ -385,14 +933,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p8-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8255482041,
+                51.7871887487
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9414898742,
+                51.7871873109
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9414191166,
+                51.7332586157
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                26000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8256154884,
+                51.7332600517
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Nieuwe dijk"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1857"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "6"
+            ]
+          }
+        }
+      ],
+      "navDate": "1857-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p9",
       "type": "Canvas",
       "label": {
         "none": [
-          "9"
+          "7. Dordrecht (1858)"
         ]
       },
       "height": 7815,
@@ -424,14 +1081,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p9-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.593321866,
+                51.8407778123
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7094008499,
+                51.8410043829
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7096068189,
+                51.7870763153
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -20000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.5936663037,
+                51.7868500116
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Dordrecht"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "7"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p10",
       "type": "Canvas",
       "label": {
         "none": [
-          "10"
+          "8. Sliedrecht (1858)"
         ]
       },
       "height": 7746,
@@ -463,14 +1229,123 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p10-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7094008499,
+                51.8410043829
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8254807079,
+                51.8411169489
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8255482041,
+                51.7871887487
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -12000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.7096068189,
+                51.7870763153
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Sliedrecht"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1858"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "8"
+            ]
+          }
+        }
+      ],
+      "navDate": "1858-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p11",
       "type": "Canvas",
       "label": {
         "none": [
-          "11"
+          "9. Giessendam (1857)"
         ]
       },
       "height": 7816,
@@ -502,7 +1377,116 @@
             }
           ]
         }
-      ]
+      ],
+      "navPlace": {
+        "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p11-navplace",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8254807079,
+                51.8411169489
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                38000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9415608522,
+                51.8411155093
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.9414898742,
+                51.7871873109
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "bonneCoords": [
+                -4000.0,
+                32000.0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.8255482041,
+                51.7871887487
+              ]
+            }
+          }
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Giessendam"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1857"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Sheet number"
+            ]
+          },
+          "value": {
+            "none": [
+              "9"
+            ]
+          }
+        }
+      ],
+      "navDate": "1857-01-01T00:00:00Z"
     },
     {
       "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462108/canvas/p12",

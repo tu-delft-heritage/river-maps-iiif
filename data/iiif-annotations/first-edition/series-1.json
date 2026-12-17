@@ -1,0 +1,1720 @@
+{
+  "type": "AnnotationPage",
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "items": [
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F58%2F02%2F74%2F58027421064446388927309413620615990877.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/58/02/74/58027421064446388927309413620615990877.jp2",
+          "type": "ImageService2",
+          "height": 6704,
+          "width": 10806,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p3",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "3"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10806\" height=\"6704\"><polygon points=\"349,376 2033,383 3715,387 5401,387 7089,393 8769,391 10466,399 10481,2358 10487,4315 10492,6281 8788,6277 7093,6275 5401,6270 3712,6257 2021,6257 328,6258 325,4844 330,3358 338,1868\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [349, 376] }, "geometry": { "type": "Point", "coordinates": [6.0453129078, 51.8776542949] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10466, 399] }, "geometry": { "type": "Point", "coordinates": [6.1716326206, 51.8763444751] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10492, 6281] }, "geometry": { "type": "Point", "coordinates": [6.1703487722, 51.8314115638] } },
+          { "type": "Feature", "properties": { "resourceCoords": [328, 6258] }, "geometry": { "type": "Point", "coordinates": [6.044154753, 51.8327200962] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2033, 383] }, "geometry": { "type": "Point", "coordinates": [6.0663662, 51.877436] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3715, 387] }, "geometry": { "type": "Point", "coordinates": [6.0874195, 51.8772177] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5401, 387] }, "geometry": { "type": "Point", "coordinates": [6.1084728, 51.8769994] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7089, 393] }, "geometry": { "type": "Point", "coordinates": [6.129526, 51.8767811] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8769, 391] }, "geometry": { "type": "Point", "coordinates": [6.1505793, 51.8765628] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10481, 2358] }, "geometry": { "type": "Point", "coordinates": [6.1712047, 51.8613668] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10487, 4315] }, "geometry": { "type": "Point", "coordinates": [6.1707767, 51.8463892] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8788, 6277] }, "geometry": { "type": "Point", "coordinates": [6.1493164, 51.8316297] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7093, 6275] }, "geometry": { "type": "Point", "coordinates": [6.1282841, 51.8318477] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5401, 6270] }, "geometry": { "type": "Point", "coordinates": [6.1072518, 51.8320658] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3712, 6257] }, "geometry": { "type": "Point", "coordinates": [6.0862194, 51.8322839] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2021, 6257] }, "geometry": { "type": "Point", "coordinates": [6.0651871, 51.832502] } },
+          { "type": "Feature", "properties": { "resourceCoords": [325, 4844] }, "geometry": { "type": "Point", "coordinates": [6.0444324348, 51.8435043363] } },
+          { "type": "Feature", "properties": { "resourceCoords": [330, 3358] }, "geometry": { "type": "Point", "coordinates": [6.0447259, 51.8548877] } },
+          { "type": "Feature", "properties": { "resourceCoords": [338, 1868] }, "geometry": { "type": "Point", "coordinates": [6.0450194, 51.866271] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F42%2F58%2F64%2F42586479901348328751413985233667051334.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/42/58/64/42586479901348328751413985233667051334.jp2",
+          "type": "ImageService2",
+          "height": 6848,
+          "width": 10746,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p4",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "4"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10746\" height=\"6848\"><polygon points=\"677,430 2537,433 4393,436 6242,433 8108,438 9976,437 9978,1844 9982,3326 9987,4808 10002,6299 8241,6306 6494,6303 4954,6313 3412,6293 1864,6292 704,6277 687,4326 682,2380\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [677, 430] }, "geometry": { "type": "Point", "coordinates": [5.9294012884, 51.8895240795] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9976, 437] }, "geometry": { "type": "Point", "coordinates": [6.0455913147, 51.8884384496] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10002, 6299] }, "geometry": { "type": "Point", "coordinates": [6.0444324348, 51.8435043363] } },
+          { "type": "Feature", "properties": { "resourceCoords": [704, 6277] }, "geometry": { "type": "Point", "coordinates": [5.9283580854, 51.8445888989] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2537, 433] }, "geometry": { "type": "Point", "coordinates": [5.9526393, 51.889307] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4393, 436] }, "geometry": { "type": "Point", "coordinates": [5.9758773, 51.8890898] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6242, 433] }, "geometry": { "type": "Point", "coordinates": [5.9991153, 51.8888727] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8108, 438] }, "geometry": { "type": "Point", "coordinates": [6.0223533, 51.8886556] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9978, 1844] }, "geometry": { "type": "Point", "coordinates": [6.0453129078, 51.8776542949] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9982, 3326] }, "geometry": { "type": "Point", "coordinates": [6.0450194, 51.866271] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9987, 4808] }, "geometry": { "type": "Point", "coordinates": [6.0447259, 51.8548877] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8241, 6306] }, "geometry": { "type": "Point", "coordinates": [6.0226688, 51.8437144] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6494, 6303] }, "geometry": { "type": "Point", "coordinates": [6.0009052119, 51.8439244051] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4954, 6313] }, "geometry": { "type": "Point", "coordinates": [5.9815594, 51.8441028] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3412, 6293] }, "geometry": { "type": "Point", "coordinates": [5.9622135, 51.8442812] } },
+          { "type": "Feature", "properties": { "resourceCoords": [1864, 6292] }, "geometry": { "type": "Point", "coordinates": [5.9428676808, 51.8444595623] } },
+          { "type": "Feature", "properties": { "resourceCoords": [687, 4326] }, "geometry": { "type": "Point", "coordinates": [5.9287058, 51.8595673] } },
+          { "type": "Feature", "properties": { "resourceCoords": [682, 2380] }, "geometry": { "type": "Point", "coordinates": [5.9290536, 51.8745457] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F88%2F55%2F21%2F88552181753853146119455691427170055619.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/88/55/21/88552181753853146119455691427170055619.jp2",
+          "type": "ImageService2",
+          "height": 5299,
+          "width": 7194,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p5",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "5"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"7194\" height=\"5299\"><polygon points=\"1421,1289 2973,1283 4527,1282 6073,1277 6075,2729 6083,4183 4532,4187 2976,4192 1417,4199 1417,2742\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [1421, 1289] }, "geometry": { "type": "Point", "coordinates": [5.9428676808, 51.8444595623] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6073, 1277] }, "geometry": { "type": "Point", "coordinates": [6.0009052119, 51.8439244051] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6083, 4183] }, "geometry": { "type": "Point", "coordinates": [6.0003485497, 51.8214570086] } },
+          { "type": "Feature", "properties": { "resourceCoords": [1417, 4199] }, "geometry": { "type": "Point", "coordinates": [5.9423398821, 51.8219919029] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2973, 1283] }, "geometry": { "type": "Point", "coordinates": [5.9622135, 51.8442812] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4527, 1282] }, "geometry": { "type": "Point", "coordinates": [5.9815594, 51.8441028] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6075, 2729] }, "geometry": { "type": "Point", "coordinates": [6.0006269, 51.8326907] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4532, 4187] }, "geometry": { "type": "Point", "coordinates": [5.9810123, 51.8216353] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2976, 4192] }, "geometry": { "type": "Point", "coordinates": [5.9616761, 51.8218136] } },
+          { "type": "Feature", "properties": { "resourceCoords": [1417, 2742] }, "geometry": { "type": "Point", "coordinates": [5.9426038, 51.8332257] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F11%2F18%2F37%2F111837713236080829882710438199068741421.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/11/18/37/111837713236080829882710438199068741421.jp2",
+          "type": "ImageService2",
+          "height": 7026,
+          "width": 10851,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p6",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "6"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10851\" height=\"7026\"><polygon points=\"798,617 2664,619 4521,621 6371,621 8224,631 10083,640 10087,2589 10095,4538 10101,6496 8223,6494 6354,6491 4499,6483 2632,6480 767,6465 773,4592 783,2610\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [798, 617] }, "geometry": { "type": "Point", "coordinates": [5.8132059435, 51.8904956062] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10083, 640] }, "geometry": { "type": "Point", "coordinates": [5.9294012884, 51.8895240795] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10101, 6496] }, "geometry": { "type": "Point", "coordinates": [5.9283580854, 51.8445888989] } },
+          { "type": "Feature", "properties": { "resourceCoords": [767, 6465] }, "geometry": { "type": "Point", "coordinates": [5.8122784381, 51.8455594704] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2664, 619] }, "geometry": { "type": "Point", "coordinates": [5.836445, 51.8903013] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4521, 621] }, "geometry": { "type": "Point", "coordinates": [5.8596841, 51.890107] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6371, 621] }, "geometry": { "type": "Point", "coordinates": [5.8829232, 51.8899127] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8224, 631] }, "geometry": { "type": "Point", "coordinates": [5.9061622, 51.8897184] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10087, 2589] }, "geometry": { "type": "Point", "coordinates": [5.9290536, 51.8745457] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10095, 4538] }, "geometry": { "type": "Point", "coordinates": [5.9287058, 51.8595673] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8223, 6494] }, "geometry": { "type": "Point", "coordinates": [5.9051422, 51.844783] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6354, 6491] }, "geometry": { "type": "Point", "coordinates": [5.8819262, 51.8449771] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4499, 6483] }, "geometry": { "type": "Point", "coordinates": [5.8587103, 51.8451712] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2632, 6480] }, "geometry": { "type": "Point", "coordinates": [5.8354944, 51.8453654] } },
+          { "type": "Feature", "properties": { "resourceCoords": [773, 4592] }, "geometry": { "type": "Point", "coordinates": [5.8125749767, 51.8599390721] } },
+          { "type": "Feature", "properties": { "resourceCoords": [783, 2610] }, "geometry": { "type": "Point", "coordinates": [5.8128905, 51.8752173] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F77%2F81%2F12%2F77811274778134220520665830879814878651.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/77/81/12/77811274778134220520665830879814878651.jp2",
+          "type": "ImageService2",
+          "height": 6997,
+          "width": 10779,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p7",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "7"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10779\" height=\"6997\"><polygon points=\"677,611 2536,615 4394,625 6241,623 8096,638 9964,650 9966,2518 9975,4497 9990,6492 8113,6495 6243,6498 4387,6486 2523,6475 649,6463 651,4946 664,2779\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [677, 611] }, "geometry": { "type": "Point", "coordinates": [5.6972660898, 51.9057327816] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9964, 650] }, "geometry": { "type": "Point", "coordinates": [5.8135032566, 51.9048750953] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9990, 6492] }, "geometry": { "type": "Point", "coordinates": [5.8125749767, 51.8599390721] } },
+          { "type": "Feature", "properties": { "resourceCoords": [649, 6463] }, "geometry": { "type": "Point", "coordinates": [5.6964536225, 51.8607959148] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2536, 615] }, "geometry": { "type": "Point", "coordinates": [5.7205135, 51.9055612] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4394, 625] }, "geometry": { "type": "Point", "coordinates": [5.743761, 51.9053897] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6241, 623] }, "geometry": { "type": "Point", "coordinates": [5.7670084, 51.9052182] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8096, 638] }, "geometry": { "type": "Point", "coordinates": [5.7902558, 51.9050466] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9966, 2518] }, "geometry": { "type": "Point", "coordinates": [5.8132059435, 51.8904956062] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9975, 4497] }, "geometry": { "type": "Point", "coordinates": [5.8128905, 51.8752173] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8113, 6495] }, "geometry": { "type": "Point", "coordinates": [5.7893507, 51.8601104] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6243, 6498] }, "geometry": { "type": "Point", "coordinates": [5.7661264, 51.8602818] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4387, 6486] }, "geometry": { "type": "Point", "coordinates": [5.7429022, 51.8604532] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2523, 6475] }, "geometry": { "type": "Point", "coordinates": [5.7196779, 51.8606245] } },
+          { "type": "Feature", "properties": { "resourceCoords": [651, 4946] }, "geometry": { "type": "Point", "coordinates": [5.6966646602, 51.8724795338] } },
+          { "type": "Feature", "properties": { "resourceCoords": [664, 2779] }, "geometry": { "type": "Point", "coordinates": [5.6969654, 51.8891062] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F14%2F61%2F83%2F146183501291312303906946149260559392678.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/14/61/83/146183501291312303906946149260559392678.jp2",
+          "type": "ImageService2",
+          "height": 6997,
+          "width": 10770,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p8",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "8"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10770\" height=\"6997\"><polygon points=\"780,612 2634,614 4490,621 6329,629 8183,638 10039,642 10032,2149 10019,4317 10012,6486 8153,6483 6302,6481 4465,6471 2621,6460 771,6447 771,4506 771,2565\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [780, 612] }, "geometry": { "type": "Point", "coordinates": [5.5812062024, 51.9181600333] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10039, 642] }, "geometry": { "type": "Point", "coordinates": [5.6974776788, 51.9174163096] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10012, 6486] }, "geometry": { "type": "Point", "coordinates": [5.6966646602, 51.8724795338] } },
+          { "type": "Feature", "properties": { "resourceCoords": [771, 6447] }, "geometry": { "type": "Point", "coordinates": [5.5805090913, 51.8732225259] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2634, 614] }, "geometry": { "type": "Point", "coordinates": [5.6044605, 51.9180113] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4490, 621] }, "geometry": { "type": "Point", "coordinates": [5.6277148, 51.9178625] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6329, 629] }, "geometry": { "type": "Point", "coordinates": [5.6509691, 51.9177138] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8183, 638] }, "geometry": { "type": "Point", "coordinates": [5.6742234, 51.9175651] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10032, 2149] }, "geometry": { "type": "Point", "coordinates": [5.6972660898, 51.9057327816] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10019, 4317] }, "geometry": { "type": "Point", "coordinates": [5.6969654, 51.8891062] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8153, 6483] }, "geometry": { "type": "Point", "coordinates": [5.6734335, 51.8726281] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6302, 6481] }, "geometry": { "type": "Point", "coordinates": [5.6502024, 51.8727767] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4465, 6471] }, "geometry": { "type": "Point", "coordinates": [5.6269713, 51.8729253] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2621, 6460] }, "geometry": { "type": "Point", "coordinates": [5.6037402, 51.8730739] } },
+          { "type": "Feature", "properties": { "resourceCoords": [771, 4506] }, "geometry": { "type": "Point", "coordinates": [5.5807415, 51.8882017] } },
+          { "type": "Feature", "properties": { "resourceCoords": [771, 2565] }, "geometry": { "type": "Point", "coordinates": [5.5809738, 51.9031809] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F13%2F86%2F48%2F138648802533027900018541091932381914954.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/13/86/48/138648802533027900018541091932381914954.jp2",
+          "type": "ImageService2",
+          "height": 7035,
+          "width": 10812,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p9",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "9"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10812\" height=\"7035\"><polygon points=\"795,644 2645,645 4489,648 6309,644 8159,663 10014,677 10018,2603 10034,4560 10038,6511 8169,6506 6326,6501 4485,6494 2639,6487 779,6473 784,4603 791,2736\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [795, 644] }, "geometry": { "type": "Point", "coordinates": [5.4649311687, 51.9187895694] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10014, 677] }, "geometry": { "type": "Point", "coordinates": [5.5812062024, 51.9181600333] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10038, 6511] }, "geometry": { "type": "Point", "coordinates": [5.5805090913, 51.8732225259] } },
+          { "type": "Feature", "properties": { "resourceCoords": [779, 6473] }, "geometry": { "type": "Point", "coordinates": [5.4643499788, 51.8738514425] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2645, 645] }, "geometry": { "type": "Point", "coordinates": [5.4881862, 51.9186637] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4489, 648] }, "geometry": { "type": "Point", "coordinates": [5.5114412, 51.9185378] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6309, 644] }, "geometry": { "type": "Point", "coordinates": [5.5346962, 51.9184118] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8159, 663] }, "geometry": { "type": "Point", "coordinates": [5.5579512, 51.9182859] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10018, 2603] }, "geometry": { "type": "Point", "coordinates": [5.5809738, 51.9031809] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10034, 4560] }, "geometry": { "type": "Point", "coordinates": [5.5807415, 51.8882017] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8169, 6506] }, "geometry": { "type": "Point", "coordinates": [5.5572773, 51.8733483] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6326, 6501] }, "geometry": { "type": "Point", "coordinates": [5.5340454, 51.8734741] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4485, 6494] }, "geometry": { "type": "Point", "coordinates": [5.5108136, 51.8735999] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2639, 6487] }, "geometry": { "type": "Point", "coordinates": [5.4875818, 51.8737257] } },
+          { "type": "Feature", "properties": { "resourceCoords": [784, 4603] }, "geometry": { "type": "Point", "coordinates": [5.4645359, 51.8882317] } },
+          { "type": "Feature", "properties": { "resourceCoords": [791, 2736] }, "geometry": { "type": "Point", "coordinates": [5.4647217656, 51.9026118837] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F13%2F59%2F43%2F135943015364731988145033335281213759428.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/13/59/43/135943015364731988145033335281213759428.jp2",
+          "type": "ImageService2",
+          "height": 9393,
+          "width": 7530,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p10",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "10"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"7530\" height=\"9393\"><polygon points=\"284,848 2032,838 3790,843 5541,833 7309,831 7301,2680 7292,4540 7306,5999 7329,7462 7325,8936 5579,8937 3818,8947 2050,8962 255,8997 257,7355 240,5725 244,4095 269,2472\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [284, 848] }, "geometry": { "type": "Point", "coordinates": [5.3775448392, 51.9030089564] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7309, 831] }, "geometry": { "type": "Point", "coordinates": [5.4647217656, 51.9026118837] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7325, 8936] }, "geometry": { "type": "Point", "coordinates": [5.463909287, 51.8396982336] } },
+          { "type": "Feature", "properties": { "resourceCoords": [255, 8997] }, "geometry": { "type": "Point", "coordinates": [5.376853911, 51.8400947598] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2032, 838] }, "geometry": { "type": "Point", "coordinates": [5.3993391, 51.9029097] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3790, 843] }, "geometry": { "type": "Point", "coordinates": [5.4211333, 51.9028104] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5541, 833] }, "geometry": { "type": "Point", "coordinates": [5.4429275, 51.9027112] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7301, 2680] }, "geometry": { "type": "Point", "coordinates": [5.4645359, 51.8882317] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7292, 4540] }, "geometry": { "type": "Point", "coordinates": [5.4643499788, 51.8738514425] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7306, 5999] }, "geometry": { "type": "Point", "coordinates": [5.4642031, 51.862467] } },
+          { "type": "Feature", "properties": { "resourceCoords": [7329, 7462] }, "geometry": { "type": "Point", "coordinates": [5.4640562, 51.8510826] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5579, 8937] }, "geometry": { "type": "Point", "coordinates": [5.4421454, 51.8397974] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3818, 8947] }, "geometry": { "type": "Point", "coordinates": [5.4203816, 51.8398965] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2050, 8962] }, "geometry": { "type": "Point", "coordinates": [5.3986178, 51.8399956] } },
+          { "type": "Feature", "properties": { "resourceCoords": [257, 7355] }, "geometry": { "type": "Point", "coordinates": [5.3769921, 51.8526776] } },
+          { "type": "Feature", "properties": { "resourceCoords": [240, 5725] }, "geometry": { "type": "Point", "coordinates": [5.3771303, 51.8652604] } },
+          { "type": "Feature", "properties": { "resourceCoords": [244, 4095] }, "geometry": { "type": "Point", "coordinates": [5.3772685, 51.8778433] } },
+          { "type": "Feature", "properties": { "resourceCoords": [269, 2472] }, "geometry": { "type": "Point", "coordinates": [5.3774067, 51.8904261] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F23%2F87%2F36%2F23873645279261881557883707262535665105.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/23/87/36/23873645279261881557883707262535665105.jp2",
+          "type": "ImageService2",
+          "height": 6820,
+          "width": 10733,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p11",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "11"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10733\" height=\"6820\"><polygon points=\"696,483 3012,482 4745,481 6472,478 8204,483 9942,491 9943,2434 9948,4392 9958,6334 8097,6344 6245,6352 4408,6349 2560,6346 708,6337 699,4392 691,2444\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [696, 483] }, "geometry": { "type": "Point", "coordinates": [5.347835127, 51.8402126855] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9942, 491] }, "geometry": { "type": "Point", "coordinates": [5.463909287, 51.8396982336] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9958, 6334] }, "geometry": { "type": "Point", "coordinates": [5.4633307576, 51.794759495] } },
+          { "type": "Feature", "properties": { "resourceCoords": [708, 6337] }, "geometry": { "type": "Point", "coordinates": [5.3473719994, 51.7952734416] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3012, 482] }, "geometry": { "type": "Point", "coordinates": [5.376853911, 51.8400947598] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4745, 481] }, "geometry": { "type": "Point", "coordinates": [5.3986178, 51.8399956] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6472, 478] }, "geometry": { "type": "Point", "coordinates": [5.4203816, 51.8398965] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8204, 483] }, "geometry": { "type": "Point", "coordinates": [5.4421454, 51.8397974] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9943, 2434] }, "geometry": { "type": "Point", "coordinates": [5.4637164, 51.8247187] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9948, 4392] }, "geometry": { "type": "Point", "coordinates": [5.4635236, 51.8097391] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8097, 6344] }, "geometry": { "type": "Point", "coordinates": [5.440139, 51.7948623] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6245, 6352] }, "geometry": { "type": "Point", "coordinates": [5.4169473, 51.7949651] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4408, 6349] }, "geometry": { "type": "Point", "coordinates": [5.3937555, 51.7950679] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2560, 6346] }, "geometry": { "type": "Point", "coordinates": [5.3705638, 51.7951707] } },
+          { "type": "Feature", "properties": { "resourceCoords": [699, 4392] }, "geometry": { "type": "Point", "coordinates": [5.3475264, 51.8102532] } },
+          { "type": "Feature", "properties": { "resourceCoords": [691, 2444] }, "geometry": { "type": "Point", "coordinates": [5.3476808, 51.8252329] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F24%2F02%2F03%2F2402039082989122527156197459617261309.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/24/02/03/2402039082989122527156197459617261309.jp2",
+          "type": "ImageService2",
+          "height": 6961,
+          "width": 10831,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p12",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "12"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10831\" height=\"6961\"><polygon points=\"802,503 2648,508 4506,516 6344,512 8199,522 10057,525 10059,2476 10059,4430 10060,6384 8195,6390 6341,6394 4500,6385 2644,6380 779,6358 785,4413 792,2465\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [802, 503] }, "geometry": { "type": "Point", "coordinates": [5.2317586087, 51.8406131386] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10057, 525] }, "geometry": { "type": "Point", "coordinates": [5.347835127, 51.8402126855] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10060, 6384] }, "geometry": { "type": "Point", "coordinates": [5.3473719994, 51.7952734416] } },
+          { "type": "Feature", "properties": { "resourceCoords": [779, 6358] }, "geometry": { "type": "Point", "coordinates": [5.2314108923, 51.7956735013] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2648, 508] }, "geometry": { "type": "Point", "coordinates": [5.2549739, 51.840533] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4506, 516] }, "geometry": { "type": "Point", "coordinates": [5.2781892, 51.840453] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6344, 512] }, "geometry": { "type": "Point", "coordinates": [5.3014045, 51.8403729] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8199, 522] }, "geometry": { "type": "Point", "coordinates": [5.3246198, 51.8402928] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10059, 2476] }, "geometry": { "type": "Point", "coordinates": [5.3476808, 51.8252329] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10059, 4430] }, "geometry": { "type": "Point", "coordinates": [5.3475264, 51.8102532] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8195, 6390] }, "geometry": { "type": "Point", "coordinates": [5.3241798, 51.7953535] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6341, 6394] }, "geometry": { "type": "Point", "coordinates": [5.3009876, 51.7954335] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4500, 6385] }, "geometry": { "type": "Point", "coordinates": [5.2777953, 51.7955135] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2644, 6380] }, "geometry": { "type": "Point", "coordinates": [5.2546031, 51.7955935] } },
+          { "type": "Feature", "properties": { "resourceCoords": [785, 4413] }, "geometry": { "type": "Point", "coordinates": [5.2315268, 51.8106534] } },
+          { "type": "Feature", "properties": { "resourceCoords": [792, 2465] }, "geometry": { "type": "Point", "coordinates": [5.2316427, 51.8256333] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F18%2F23%2F87%2F18238758618363429008752411758850716482.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/18/23/87/18238758618363429008752411758850716482.jp2",
+          "type": "ImageService2",
+          "height": 6961,
+          "width": 10797,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p13",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "13"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10797\" height=\"6961\"><polygon points=\"737,571 2591,567 4446,570 6293,567 8153,572 10015,573 10019,2525 10020,4486 10024,6446 8151,6449 6290,6453 4439,6446 2582,6446 727,6435 727,4480 732,2525\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [737, 571] }, "geometry": { "type": "Point", "coordinates": [5.1156803199, 51.84089959] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10015, 573] }, "geometry": { "type": "Point", "coordinates": [5.2317586087, 51.8406131386] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10024, 6446] }, "geometry": { "type": "Point", "coordinates": [5.2314108923, 51.7956735013] } },
+          { "type": "Feature", "properties": { "resourceCoords": [727, 6435] }, "geometry": { "type": "Point", "coordinates": [5.1154480214, 51.7959596713] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2591, 567] }, "geometry": { "type": "Point", "coordinates": [5.138896, 51.8408423] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4446, 570] }, "geometry": { "type": "Point", "coordinates": [5.1621116, 51.840785] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6293, 567] }, "geometry": { "type": "Point", "coordinates": [5.1853273, 51.8407277] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8153, 572] }, "geometry": { "type": "Point", "coordinates": [5.208543, 51.8406704] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10019, 2525] }, "geometry": { "type": "Point", "coordinates": [5.2316427, 51.8256333] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10020, 4486] }, "geometry": { "type": "Point", "coordinates": [5.2315268, 51.8106534] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8151, 6449] }, "geometry": { "type": "Point", "coordinates": [5.2082183, 51.7957307] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6290, 6453] }, "geometry": { "type": "Point", "coordinates": [5.1850257, 51.795788] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4439, 6446] }, "geometry": { "type": "Point", "coordinates": [5.1618332, 51.7958452] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2582, 6446] }, "geometry": { "type": "Point", "coordinates": [5.1386406, 51.7959024] } },
+          { "type": "Feature", "properties": { "resourceCoords": [727, 4480] }, "geometry": { "type": "Point", "coordinates": [5.1155255, 51.8109396] } },
+          { "type": "Feature", "properties": { "resourceCoords": [732, 2525] }, "geometry": { "type": "Point", "coordinates": [5.1156029, 51.8259196] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F15%2F85%2F58%2F158558840824066410213294262834407890701.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/15/85/58/158558840824066410213294262834407890701.jp2",
+          "type": "ImageService2",
+          "height": 6975,
+          "width": 10788,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p14",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "14"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10788\" height=\"6975\"><polygon points=\"770,576 2620,574 4467,570 6300,559 8154,572 10008,581 10009,2526 10026,4479 10035,6426 8172,6437 6314,6444 4470,6439 2619,6441 771,6435 764,4480 764,2531\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [770, 576] }, "geometry": { "type": "Point", "coordinates": [4.999600848, 51.8410720375] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10008, 581] }, "geometry": { "type": "Point", "coordinates": [5.1156803199, 51.84089959] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10035, 6426] }, "geometry": { "type": "Point", "coordinates": [5.1154480214, 51.7959596713] } },
+          { "type": "Feature", "properties": { "resourceCoords": [771, 6435] }, "geometry": { "type": "Point", "coordinates": [4.9994839721, 51.7961319494] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2620, 574] }, "geometry": { "type": "Point", "coordinates": [5.0228167, 51.8410375] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4467, 570] }, "geometry": { "type": "Point", "coordinates": [5.0460326, 51.8410031] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6300, 559] }, "geometry": { "type": "Point", "coordinates": [5.0692485, 51.8409686] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8154, 572] }, "geometry": { "type": "Point", "coordinates": [5.0924644, 51.8409341] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10009, 2526] }, "geometry": { "type": "Point", "coordinates": [5.1156029, 51.8259196] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10026, 4479] }, "geometry": { "type": "Point", "coordinates": [5.1155255, 51.8109396] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8172, 6437] }, "geometry": { "type": "Point", "coordinates": [5.0922552, 51.7959941] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6314, 6444] }, "geometry": { "type": "Point", "coordinates": [5.0690624, 51.7960286] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4470, 6439] }, "geometry": { "type": "Point", "coordinates": [5.0458696, 51.796063] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2619, 6441] }, "geometry": { "type": "Point", "coordinates": [5.0226768, 51.7960975] } },
+          { "type": "Feature", "properties": { "resourceCoords": [764, 4480] }, "geometry": { "type": "Point", "coordinates": [4.9995229, 51.811112] } },
+          { "type": "Feature", "properties": { "resourceCoords": [764, 2531] }, "geometry": { "type": "Point", "coordinates": [4.9995619, 51.826092] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F16%2F77%2F36%2F167736843524451569931213258963282759924.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/16/77/36/167736843524451569931213258963282759924.jp2",
+          "type": "ImageService2",
+          "height": 7057,
+          "width": 10827,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p15",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "15"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10827\" height=\"7057\"><polygon points=\"799,631 2646,638 4493,642 6331,636 8178,649 10034,658 10031,2595 10029,4548 10029,6493 8168,6493 6315,6494 4474,6483 2628,6475 778,6456 779,4900 787,3355 793,1798\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [799, 631] }, "geometry": { "type": "Point", "coordinates": [4.883520781, 51.8411304798] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10034, 658] }, "geometry": { "type": "Point", "coordinates": [4.999600848, 51.8410720375] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10029, 6493] }, "geometry": { "type": "Point", "coordinates": [4.9994839721, 51.7961319494] } },
+          { "type": "Feature", "properties": { "resourceCoords": [778, 6456] }, "geometry": { "type": "Point", "coordinates": [4.8835193299, 51.7961903342] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2646, 638] }, "geometry": { "type": "Point", "coordinates": [4.9067368, 51.8411188] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4493, 642] }, "geometry": { "type": "Point", "coordinates": [4.9299528, 51.8411071] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6331, 636] }, "geometry": { "type": "Point", "coordinates": [4.9531688, 51.8410954] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8178, 649] }, "geometry": { "type": "Point", "coordinates": [4.9763848, 51.8410837] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10031, 2595] }, "geometry": { "type": "Point", "coordinates": [4.9995619, 51.826092] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10029, 4548] }, "geometry": { "type": "Point", "coordinates": [4.9995229, 51.811112] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8168, 6493] }, "geometry": { "type": "Point", "coordinates": [4.976291, 51.7961436] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6315, 6494] }, "geometry": { "type": "Point", "coordinates": [4.9530981, 51.7961553] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4474, 6483] }, "geometry": { "type": "Point", "coordinates": [4.9299052, 51.796167] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2628, 6475] }, "geometry": { "type": "Point", "coordinates": [4.9067123, 51.7961787] } },
+          { "type": "Feature", "properties": { "resourceCoords": [779, 4900] }, "geometry": { "type": "Point", "coordinates": [4.8835197, 51.8081744] } },
+          { "type": "Feature", "properties": { "resourceCoords": [787, 3355] }, "geometry": { "type": "Point", "coordinates": [4.8835201, 51.8201584] } },
+          { "type": "Feature", "properties": { "resourceCoords": [793, 1798] }, "geometry": { "type": "Point", "coordinates": [4.8835204905, 51.8321424783] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F98%2F44%2F67%2F98446735856582031583105430356381864428.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/98/44/67/98446735856582031583105430356381864428.jp2",
+          "type": "ImageService2",
+          "height": 7057,
+          "width": 10779,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p16",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "16"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10779\" height=\"7057\"><polygon points=\"791,502 2642,512 4490,515 6327,510 8178,519 10032,515 10042,2081 10048,3640 10039,5185 10051,6363 8188,6365 6333,6368 4482,6356 2627,6356 777,6340 776,4394 783,2448\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [791, 502] }, "geometry": { "type": "Point", "coordinates": [4.767463525, 51.8320869259] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10032, 515] }, "geometry": { "type": "Point", "coordinates": [4.8835204905, 51.8321424783] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10051, 6363] }, "geometry": { "type": "Point", "coordinates": [4.8835190401, 51.7872022637] } },
+          { "type": "Feature", "properties": { "resourceCoords": [777, 6340] }, "geometry": { "type": "Point", "coordinates": [4.7675774393, 51.7871467659] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2642, 512] }, "geometry": { "type": "Point", "coordinates": [4.7906749, 51.832098] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4490, 515] }, "geometry": { "type": "Point", "coordinates": [4.8138863, 51.8321091] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6327, 510] }, "geometry": { "type": "Point", "coordinates": [4.8370977, 51.8321203] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8178, 519] }, "geometry": { "type": "Point", "coordinates": [4.8603091, 51.8321314] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10042, 2081] }, "geometry": { "type": "Point", "coordinates": [4.8835201, 51.8201584] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10048, 3640] }, "geometry": { "type": "Point", "coordinates": [4.8835197, 51.8081744] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10039, 5185] }, "geometry": { "type": "Point", "coordinates": [4.8835193299, 51.7961903342] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8188, 6365] }, "geometry": { "type": "Point", "coordinates": [4.8603307, 51.7871912] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6333, 6368] }, "geometry": { "type": "Point", "coordinates": [4.8371424, 51.7871801] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4482, 6356] }, "geometry": { "type": "Point", "coordinates": [4.8139541, 51.787169] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2627, 6356] }, "geometry": { "type": "Point", "coordinates": [4.7907658, 51.7871579] } },
+          { "type": "Feature", "properties": { "resourceCoords": [776, 4394] }, "geometry": { "type": "Point", "coordinates": [4.7675395, 51.8021268] } },
+          { "type": "Feature", "properties": { "resourceCoords": [783, 2448] }, "geometry": { "type": "Point", "coordinates": [4.7675015, 51.8171069] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F11%2F47%2F42%2F114742555405183086994365726270905865478.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/11/47/42/114742555405183086994365726270905865478.jp2",
+          "type": "ImageService2",
+          "height": 7057,
+          "width": 10779,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p17",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "17"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10779\" height=\"7057\"><polygon points=\"742,615 2593,621 4446,628 6291,625 8148,637 10008,638 10013,2589 10027,4545 10031,6495 8163,6502 6306,6503 4451,6493 2594,6487 734,6472 731,5305 741,3739 743,2180\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [742, 615] }, "geometry": { "type": "Point", "coordinates": [4.6514071392, 51.8319173908] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10008, 638] }, "geometry": { "type": "Point", "coordinates": [4.767463525, 51.8320869259] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10031, 6495] }, "geometry": { "type": "Point", "coordinates": [4.7675774393, 51.7871467659] } },
+          { "type": "Feature", "properties": { "resourceCoords": [734, 6472] }, "geometry": { "type": "Point", "coordinates": [4.651636416, 51.7869773972] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2593, 621] }, "geometry": { "type": "Point", "coordinates": [4.6746184, 51.8319513] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4446, 628] }, "geometry": { "type": "Point", "coordinates": [4.6978297, 51.8319852] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6291, 625] }, "geometry": { "type": "Point", "coordinates": [4.721041, 51.8320191] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8148, 637] }, "geometry": { "type": "Point", "coordinates": [4.7442522, 51.832053] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10013, 2589] }, "geometry": { "type": "Point", "coordinates": [4.7675015, 51.8171069] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10027, 4545] }, "geometry": { "type": "Point", "coordinates": [4.7675395, 51.8021268] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8163, 6502] }, "geometry": { "type": "Point", "coordinates": [4.7443892, 51.7871129] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6306, 6503] }, "geometry": { "type": "Point", "coordinates": [4.721201, 51.787079] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4451, 6493] }, "geometry": { "type": "Point", "coordinates": [4.6980128, 51.7870451] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2594, 6487] }, "geometry": { "type": "Point", "coordinates": [4.6748246, 51.7870113] } },
+          { "type": "Feature", "properties": { "resourceCoords": [731, 5305] }, "geometry": { "type": "Point", "coordinates": [4.6515906085, 51.7959654235] } },
+          { "type": "Feature", "properties": { "resourceCoords": [741, 3739] }, "geometry": { "type": "Point", "coordinates": [4.6515295, 51.8079494] } },
+          { "type": "Feature", "properties": { "resourceCoords": [743, 2180] }, "geometry": { "type": "Point", "coordinates": [4.6514683, 51.8199334] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394375
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F67%2F13%2F30%2F67133011776364548479026425565886599218.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/67/13/30/67133011776364548479026425565886599218.jp2",
+          "type": "ImageService2",
+          "height": 7057,
+          "width": 10695,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p18",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "18"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10695\" height=\"7057\"><polygon points=\"670,605 2531,608 4385,617 6231,612 8085,626 9941,631 9939,1797 9941,3364 9938,4926 9942,6491 8392,6498 6845,6496 5300,6488 3755,6472 2209,6463 658,6455 658,4117 669,2355\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [670, 605] }, "geometry": { "type": "Point", "coordinates": [4.5352828854, 51.8406217757] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9941, 631] }, "geometry": { "type": "Point", "coordinates": [4.6513612119, 51.8409053481] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9942, 6491] }, "geometry": { "type": "Point", "coordinates": [4.6515906085, 51.7959654235] } },
+          { "type": "Feature", "properties": { "resourceCoords": [658, 6455] }, "geometry": { "type": "Point", "coordinates": [4.5356277001, 51.7956821296] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2531, 608] }, "geometry": { "type": "Point", "coordinates": [4.5584986, 51.8406785] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4385, 617] }, "geometry": { "type": "Point", "coordinates": [4.5817142, 51.8407352] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6231, 612] }, "geometry": { "type": "Point", "coordinates": [4.6049299, 51.8407919] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8085, 626] }, "geometry": { "type": "Point", "coordinates": [4.6281455, 51.8408486] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9939, 1797] }, "geometry": { "type": "Point", "coordinates": [4.6514071392, 51.8319173908] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9941, 3364] }, "geometry": { "type": "Point", "coordinates": [4.6514683, 51.8199334] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9938, 4926] }, "geometry": { "type": "Point", "coordinates": [4.6515295, 51.8079494] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8392, 6498] }, "geometry": { "type": "Point", "coordinates": [4.6322634, 51.795923] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6845, 6496] }, "geometry": { "type": "Point", "coordinates": [4.6129362, 51.7958805] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5300, 6488] }, "geometry": { "type": "Point", "coordinates": [4.5936089723, 51.7958380129] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3755, 6472] }, "geometry": { "type": "Point", "coordinates": [4.5742819, 51.7957861] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2209, 6463] }, "geometry": { "type": "Point", "coordinates": [4.5549548, 51.7957341] } },
+          { "type": "Feature", "properties": { "resourceCoords": [658, 4117] }, "geometry": { "type": "Point", "coordinates": [4.5354898822, 51.8136580295] } },
+          { "type": "Feature", "properties": { "resourceCoords": [669, 2355] }, "geometry": { "type": "Point", "coordinates": [4.5353864, 51.8271399] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F68%2F73%2F62%2F68736248596431561388793951376211825055.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/68/73/62/68736248596431561388793951376211825055.jp2",
+          "type": "ImageService2",
+          "height": 7128,
+          "width": 10722,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p19",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "19"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10722\" height=\"7128\"><polygon points=\"720,670 2573,675 4422,679 6264,673 8115,683 9975,680 9976,3018 9979,4776 9982,6526 8121,6530 6266,6539 4420,6534 2572,6528 720,6513 721,5690 716,4019 720,2338\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [720, 670] }, "geometry": { "type": "Point", "coordinates": [4.4190218877, 51.8581998068] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9975, 680] }, "geometry": { "type": "Point", "coordinates": [4.5351447074, 51.8585975373] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9982, 6526] }, "geometry": { "type": "Point", "coordinates": [4.5354898822, 51.8136580295] } },
+          { "type": "Feature", "properties": { "resourceCoords": [720, 6513] }, "geometry": { "type": "Point", "coordinates": [4.4194825941, 51.8132606897] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2573, 675] }, "geometry": { "type": "Point", "coordinates": [4.4422465, 51.8582794] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4422, 679] }, "geometry": { "type": "Point", "coordinates": [4.465471, 51.8583589] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6264, 673] }, "geometry": { "type": "Point", "coordinates": [4.4886956, 51.8584384] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8115, 683] }, "geometry": { "type": "Point", "coordinates": [4.5119201, 51.858518] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9976, 3018] }, "geometry": { "type": "Point", "coordinates": [4.5352828854, 51.8406217757] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9979, 4776] }, "geometry": { "type": "Point", "coordinates": [4.5353864, 51.8271399] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8121, 6530] }, "geometry": { "type": "Point", "coordinates": [4.5122884, 51.8135786] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6266, 6539] }, "geometry": { "type": "Point", "coordinates": [4.489087, 51.8134991] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4420, 6534] }, "geometry": { "type": "Point", "coordinates": [4.4658855, 51.8134196] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2572, 6528] }, "geometry": { "type": "Point", "coordinates": [4.4426841, 51.8133402] } },
+          { "type": "Feature", "properties": { "resourceCoords": [721, 5690] }, "geometry": { "type": "Point", "coordinates": [4.4194181675, 51.8195521869] } },
+          { "type": "Feature", "properties": { "resourceCoords": [716, 4019] }, "geometry": { "type": "Point", "coordinates": [4.4192861, 51.8324347] } },
+          { "type": "Feature", "properties": { "resourceCoords": [720, 2338] }, "geometry": { "type": "Point", "coordinates": [4.419154, 51.8453173] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F29%2F25%2F22%2F29252274679898210707652927478230806878.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/29/25/22/29252274679898210707652927478230806878.jp2",
+          "type": "ImageService2",
+          "height": 6976,
+          "width": 10720,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p20",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "20"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10720\" height=\"6976\"><polygon points=\"747,565 2592,578 4443,581 6282,577 8133,593 9993,597 9994,1421 10001,3091 10002,4764 10010,6438 8140,6440 6284,6442 4433,6431 2582,6427 722,6414 722,4657 733,2905 738,1152\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [747, 565] }, "geometry": { "type": "Point", "coordinates": [4.3028206226, 51.8639794108] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9993, 597] }, "geometry": { "type": "Point", "coordinates": [4.4189572928, 51.8644912555] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10010, 6438] }, "geometry": { "type": "Point", "coordinates": [4.4194181675, 51.8195521869] } },
+          { "type": "Feature", "properties": { "resourceCoords": [722, 6414] }, "geometry": { "type": "Point", "coordinates": [4.3033970621, 51.8190408451] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2592, 578] }, "geometry": { "type": "Point", "coordinates": [4.326048, 51.8640818] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4443, 581] }, "geometry": { "type": "Point", "coordinates": [4.3492753, 51.8641841] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6282, 577] }, "geometry": { "type": "Point", "coordinates": [4.3725026, 51.8642865] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8133, 593] }, "geometry": { "type": "Point", "coordinates": [4.39573, 51.8643889] } },
+          { "type": "Feature", "properties": { "resourceCoords": [9994, 1421] }, "geometry": { "type": "Point", "coordinates": [4.4190218877, 51.8581998068] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10001, 3091] }, "geometry": { "type": "Point", "coordinates": [4.419154, 51.8453173] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10002, 4764] }, "geometry": { "type": "Point", "coordinates": [4.4192861, 51.8324347] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8140, 6440] }, "geometry": { "type": "Point", "coordinates": [4.3962139, 51.8194499] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6284, 6442] }, "geometry": { "type": "Point", "coordinates": [4.3730097, 51.8193477] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4433, 6431] }, "geometry": { "type": "Point", "coordinates": [4.3498055, 51.8192454] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2582, 6427] }, "geometry": { "type": "Point", "coordinates": [4.3266013, 51.8191431] } },
+          { "type": "Feature", "properties": { "resourceCoords": [722, 4657] }, "geometry": { "type": "Point", "coordinates": [4.3032242, 51.8325224] } },
+          { "type": "Feature", "properties": { "resourceCoords": [733, 2905] }, "geometry": { "type": "Point", "coordinates": [4.3030512, 51.846004] } },
+          { "type": "Feature", "properties": { "resourceCoords": [738, 1152] }, "geometry": { "type": "Point", "coordinates": [4.3028783343, 51.8594855698] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F21%2F94%2F08%2F21940839484760536722638406870331891186.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/21/94/08/21940839484760536722638406870331891186.jp2",
+          "type": "ImageService2",
+          "height": 8042,
+          "width": 10882,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p21",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "21"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10882\" height=\"8042\"><polygon points=\"808,534 2658,526 4508,519 6349,513 8204,519 10069,529 10068,2267 10075,4014 10078,5761 10087,7499 8236,7515 6388,7529 4551,7535 2707,7536 857,7532 843,5787 836,4042 824,2288\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [808, 534] }, "geometry": { "type": "Point", "coordinates": [4.3021269062, 51.9179052308] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10069, 529] }, "geometry": { "type": "Point", "coordinates": [4.4184026524, 51.9184176804] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10087, 7499] }, "geometry": { "type": "Point", "coordinates": [4.4189572928, 51.8644912555] } },
+          { "type": "Feature", "properties": { "resourceCoords": [857, 7532] }, "geometry": { "type": "Point", "coordinates": [4.3028206226, 51.8639794108] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2658, 526] }, "geometry": { "type": "Point", "coordinates": [4.3253821, 51.9180077] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4508, 519] }, "geometry": { "type": "Point", "coordinates": [4.3486372, 51.9181102] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6349, 513] }, "geometry": { "type": "Point", "coordinates": [4.3718924, 51.9182127] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8204, 519] }, "geometry": { "type": "Point", "coordinates": [4.3951475, 51.9183152] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10068, 2267] }, "geometry": { "type": "Point", "coordinates": [4.4185413, 51.9049361] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10075, 4014] }, "geometry": { "type": "Point", "coordinates": [4.41868, 51.8914545] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10078, 5761] }, "geometry": { "type": "Point", "coordinates": [4.4188186, 51.8779729] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8236, 7515] }, "geometry": { "type": "Point", "coordinates": [4.39573, 51.8643889] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6388, 7529] }, "geometry": { "type": "Point", "coordinates": [4.3725026, 51.8642865] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4551, 7535] }, "geometry": { "type": "Point", "coordinates": [4.3492753, 51.8641841] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2707, 7536] }, "geometry": { "type": "Point", "coordinates": [4.326048, 51.8640818] } },
+          { "type": "Feature", "properties": { "resourceCoords": [843, 5787] }, "geometry": { "type": "Point", "coordinates": [4.3026472, 51.8774609] } },
+          { "type": "Feature", "properties": { "resourceCoords": [836, 4042] }, "geometry": { "type": "Point", "coordinates": [4.3024738, 51.8909423] } },
+          { "type": "Feature", "properties": { "resourceCoords": [824, 2288] }, "geometry": { "type": "Point", "coordinates": [4.3023003, 51.9044238] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F90%2F04%2F29%2F90042957061459753930754546962435426740.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/90/04/29/90042957061459753930754546962435426740.jp2",
+          "type": "ImageService2",
+          "height": 10641,
+          "width": 7161,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p22",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "22"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"7161\" height=\"10641\"><polygon points=\"667,703 2614,709 4568,716 6517,720 6511,2469 6504,4208 6502,5938 6498,7666 6488,9407 6490,9982 4538,9996 2581,9995 624,9992 624,8652 623,7319 635,5662 641,4012 657,2362\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [667, 703] }, "geometry": { "type": "Point", "coordinates": [4.229260485, 51.9310082274] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6517, 720] }, "geometry": { "type": "Point", "coordinates": [4.301953137, 51.9313866077] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6490, 9982] }, "geometry": { "type": "Point", "coordinates": [4.3028783343, 51.8594855698] } },
+          { "type": "Feature", "properties": { "resourceCoords": [624, 9992] }, "geometry": { "type": "Point", "coordinates": [4.2303016001, 51.8591077849] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2614, 709] }, "geometry": { "type": "Point", "coordinates": [4.2534914, 51.9311344] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4568, 716] }, "geometry": { "type": "Point", "coordinates": [4.2777223, 51.9312605] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6511, 2469] }, "geometry": { "type": "Point", "coordinates": [4.3021269062, 51.9179052308] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6504, 4208] }, "geometry": { "type": "Point", "coordinates": [4.3023003, 51.9044238] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6502, 5938] }, "geometry": { "type": "Point", "coordinates": [4.3024738, 51.8909423] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6498, 7666] }, "geometry": { "type": "Point", "coordinates": [4.3026472, 51.8774609] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6488, 9407] }, "geometry": { "type": "Point", "coordinates": [4.3028206226, 51.8639794108] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4538, 9996] }, "geometry": { "type": "Point", "coordinates": [4.2786861, 51.8593596] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2581, 9995] }, "geometry": { "type": "Point", "coordinates": [4.2544938, 51.8592337] } },
+          { "type": "Feature", "properties": { "resourceCoords": [624, 8652] }, "geometry": { "type": "Point", "coordinates": [4.2301522, 51.8694435] } },
+          { "type": "Feature", "properties": { "resourceCoords": [623, 7319] }, "geometry": { "type": "Point", "coordinates": [4.2300027249, 51.8797792534] } },
+          { "type": "Feature", "properties": { "resourceCoords": [635, 5662] }, "geometry": { "type": "Point", "coordinates": [4.2298172, 51.8925865] } },
+          { "type": "Feature", "properties": { "resourceCoords": [641, 4012] }, "geometry": { "type": "Point", "coordinates": [4.2296316, 51.9053937] } },
+          { "type": "Feature", "properties": { "resourceCoords": [657, 2362] }, "geometry": { "type": "Point", "coordinates": [4.229446, 51.918201] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F13%2F31%2F79%2F133179858153394025684240628913376603785.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/13/31/79/133179858153394025684240628913376603785.jp2",
+          "type": "ImageService2",
+          "height": 10584,
+          "width": 7160,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p23",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "23"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"7160\" height=\"10584\"><polygon points=\"611,612 2554,622 4505,631 6455,635 6457,1962 6456,3291 6456,4937 6457,6576 6456,8222 6446,9880 4499,9883 2548,9889 598,9908 592,8036 589,6179 594,4320 604,2467\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [611, 612] }, "geometry": { "type": "Point", "coordinates": [4.1562355907, 51.95125625] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6455, 635] }, "geometry": { "type": "Point", "coordinates": [4.228960358, 51.9516794397] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6446, 9880] }, "geometry": { "type": "Point", "coordinates": [4.2300027249, 51.8797792534] } },
+          { "type": "Feature", "properties": { "resourceCoords": [598, 9908] }, "geometry": { "type": "Point", "coordinates": [4.1573940066, 51.8793567299] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2554, 622] }, "geometry": { "type": "Point", "coordinates": [4.1804772, 51.9513973] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4505, 631] }, "geometry": { "type": "Point", "coordinates": [4.2047188, 51.9515384] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6457, 1962] }, "geometry": { "type": "Point", "coordinates": [4.2291104, 51.9413438] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6456, 3291] }, "geometry": { "type": "Point", "coordinates": [4.229260485, 51.9310082274] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6456, 4937] }, "geometry": { "type": "Point", "coordinates": [4.229446, 51.918201] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6457, 6576] }, "geometry": { "type": "Point", "coordinates": [4.2296316, 51.9053937] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6456, 8222] }, "geometry": { "type": "Point", "coordinates": [4.2298172, 51.8925865] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4499, 9883] }, "geometry": { "type": "Point", "coordinates": [4.2057998, 51.8796384] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2548, 9889] }, "geometry": { "type": "Point", "coordinates": [4.1815969, 51.8794976] } },
+          { "type": "Feature", "properties": { "resourceCoords": [592, 8036] }, "geometry": { "type": "Point", "coordinates": [4.1571623, 51.8937366] } },
+          { "type": "Feature", "properties": { "resourceCoords": [589, 6179] }, "geometry": { "type": "Point", "coordinates": [4.1569306, 51.9081165] } },
+          { "type": "Feature", "properties": { "resourceCoords": [594, 4320] }, "geometry": { "type": "Point", "coordinates": [4.156699, 51.9224964] } },
+          { "type": "Feature", "properties": { "resourceCoords": [604, 2467] }, "geometry": { "type": "Point", "coordinates": [4.1564673, 51.9368763] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F12%2F54%2F06%2F125406781751491715793764994492528054483.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/12/54/06/125406781751491715793764994492528054483.jp2",
+          "type": "ImageService2",
+          "height": 7129,
+          "width": 5430,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p24",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "24"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5430\" height=\"7129\"><polygon points=\"362,644 1910,646 3469,649 5033,645 5038,1814 5044,3385 5043,4954 5047,6526 3479,6520 1915,6512 354,6501 357,4550 364,2594\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [362, 644] }, "geometry": { "type": "Point", "coordinates": [4.5936089723, 51.7958380129] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5033, 645] }, "geometry": { "type": "Point", "coordinates": [4.6515906085, 51.7959654235] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5047, 6526] }, "geometry": { "type": "Point", "coordinates": [4.6518194073, 51.7510251535] } },
+          { "type": "Feature", "properties": { "resourceCoords": [354, 6501] }, "geometry": { "type": "Point", "coordinates": [4.5938953307, 51.7508978679] } },
+          { "type": "Feature", "properties": { "resourceCoords": [1910, 646] }, "geometry": { "type": "Point", "coordinates": [4.6129362, 51.7958805] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3469, 649] }, "geometry": { "type": "Point", "coordinates": [4.6322634, 51.795923] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5038, 1814] }, "geometry": { "type": "Point", "coordinates": [4.651636416, 51.7869773972] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5044, 3385] }, "geometry": { "type": "Point", "coordinates": [4.6516974, 51.7749933] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5043, 4954] }, "geometry": { "type": "Point", "coordinates": [4.6517584, 51.7630092] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3479, 6520] }, "geometry": { "type": "Point", "coordinates": [4.6325114, 51.7509827] } },
+          { "type": "Feature", "properties": { "resourceCoords": [1915, 6512] }, "geometry": { "type": "Point", "coordinates": [4.6132034, 51.7509403] } },
+          { "type": "Feature", "properties": { "resourceCoords": [357, 4550] }, "geometry": { "type": "Point", "coordinates": [4.5937999, 51.7658779] } },
+          { "type": "Feature", "properties": { "resourceCoords": [364, 2594] }, "geometry": { "type": "Point", "coordinates": [4.5937044, 51.780858] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    },
+    {
+      "id": "urn:map-series-editor:map:https%3A%2F%2Fobjects.library.uu.nl%2Ffcgi-bin%2Fiipsrv.fcgi%3FIIIF%3D%2Fmanifestation%2Fviewer%2F31%2F48%2F80%2F31488030334705460439580512187107982658.jp2:1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://objects.library.uu.nl/fcgi-bin/iipsrv.fcgi?IIIF=/manifestation/viewer/31/48/80/31488030334705460439580512187107982658.jp2",
+          "type": "ImageService2",
+          "height": 7059,
+          "width": 10860,
+          "partOf": [
+            {
+              "id": "https://objects.library.uu.nl/iiif_manifest/20.500.14918-462061/canvas/p25",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "25"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://objects.library.uu.nl/manifest/iiif/v3/20.500.14918-462061",
+                  "type": "Manifest",
+                  "label": {
+                    "none": [
+                      "*VIII*.B.b.93 (Dk37-1)"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10860\" height=\"7059\"><polygon points=\"770,603 2321,606 3872,607 5423,611 6967,609 8520,605 10076,609 10089,2567 10102,4527 10114,6489 8236,6491 6370,6492 4507,6483 2642,6484 769,6481 763,4517 769,2562\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "thinPlateSpline"
+        },
+        "features": [
+          { "type": "Feature", "properties": { "resourceCoords": [770, 603] }, "geometry": { "type": "Point", "coordinates": [4.5359716167, 51.7507421375] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10076, 609] }, "geometry": { "type": "Point", "coordinates": [4.6518194073, 51.7510251535] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10114, 6489] }, "geometry": { "type": "Point", "coordinates": [4.6520476105, 51.706084538] } },
+          { "type": "Feature", "properties": { "resourceCoords": [769, 6481] }, "geometry": { "type": "Point", "coordinates": [4.5363146384, 51.7058017993] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2321, 606] }, "geometry": { "type": "Point", "coordinates": [4.5552795, 51.750794] } },
+          { "type": "Feature", "properties": { "resourceCoords": [3872, 607] }, "geometry": { "type": "Point", "coordinates": [4.5745874, 51.750846] } },
+          { "type": "Feature", "properties": { "resourceCoords": [5423, 611] }, "geometry": { "type": "Point", "coordinates": [4.5938953307, 51.7508978679] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6967, 609] }, "geometry": { "type": "Point", "coordinates": [4.6132034, 51.7509403] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8520, 605] }, "geometry": { "type": "Point", "coordinates": [4.6325114, 51.7509827] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10089, 2567] }, "geometry": { "type": "Point", "coordinates": [4.6518955, 51.7360449] } },
+          { "type": "Feature", "properties": { "resourceCoords": [10102, 4527] }, "geometry": { "type": "Point", "coordinates": [4.6519715, 51.7210647] } },
+          { "type": "Feature", "properties": { "resourceCoords": [8236, 6491] }, "geometry": { "type": "Point", "coordinates": [4.628901, 51.706028] } },
+          { "type": "Feature", "properties": { "resourceCoords": [6370, 6492] }, "geometry": { "type": "Point", "coordinates": [4.6057544, 51.7059714] } },
+          { "type": "Feature", "properties": { "resourceCoords": [4507, 6483] }, "geometry": { "type": "Point", "coordinates": [4.5826078, 51.7059149] } },
+          { "type": "Feature", "properties": { "resourceCoords": [2642, 6484] }, "geometry": { "type": "Point", "coordinates": [4.5594612, 51.7058583] } },
+          { "type": "Feature", "properties": { "resourceCoords": [763, 4517] }, "geometry": { "type": "Point", "coordinates": [4.5362003, 51.7207819] } },
+          { "type": "Feature", "properties": { "resourceCoords": [769, 2562] }, "geometry": { "type": "Point", "coordinates": [4.536086, 51.735762] } }
+        ],
+        "_allmaps": {
+          "mapEdgeAssist": {
+            "status": "confirmed",
+            "confirmedAt": 1797505394376
+          }
+        }
+      }
+    }
+  ]
+}
